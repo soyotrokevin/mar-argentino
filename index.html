@@ -3,22 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mar Argentino — Exploración Submarina 3D</title>
-<meta name="description" content="Sumergite desde la superficie del Atlántico Sur hasta el lecho abisal y catalogá la fauna marina en 3D.">
+<title>Mar Argentino 3D — Expedición al Fondo Marino y Cañón de Mar del Plata</title>
+<meta name="description" content="Piloteá un robot submarino (ROV) en 3D por el Mar Argentino: explorá el Cañón de Mar del Plata, Península Valdés y el Agujero Azul hasta 3.600 m.">
+<meta name="keywords" content="Mar Argentino, exploración submarina 3D, expedición mar profundo, cañón submarino de Mar del Plata, talud continental, fondo marino, fauna marina, fauna abisal, Península Valdés, Agujero Azul, robot submarino, ROV, juego interactivo 3D, corales de aguas frías, estrella de mar, ballena franca austral">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://soyotrokevin.github.io/mar-argentino/">
 <meta name="theme-color" content="#072824">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
-<meta property="og:title" content="Mar Argentino — Exploración Submarina 3D">
-<meta property="og:description" content="Explorá desde la superficie hasta el abismo y descubrí la vida que habita en las profundidades del Mar Argentino.">
+<meta property="og:site_name" content="Mar Argentino 3D">
+<meta property="og:title" content="Mar Argentino 3D — Expedición al Fondo Marino y Cañón de Mar del Plata">
+<meta property="og:description" content="Piloteá un robot submarino (ROV) en 3D por el Mar Argentino: explorá el Cañón de Mar del Plata, Península Valdés y el Agujero Azul hasta 3.600 m.">
 <meta property="og:url" content="https://soyotrokevin.github.io/mar-argentino/">
 <meta property="og:image" content="https://soyotrokevin.github.io/mar-argentino/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exploración submarina en 3D por el talud continental y el fondo marino del Mar Argentino">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mar Argentino — Exploración Submarina 3D">
-<meta name="twitter:description" content="Sumergite desde la superficie hasta el lecho abisal y catalogá la fauna marina en 3D.">
+<meta name="twitter:title" content="Mar Argentino 3D — Expedición al Fondo Marino y Cañón de Mar del Plata">
+<meta name="twitter:description" content="Piloteá un robot submarino (ROV) en 3D por el Mar Argentino: explorá el Cañón de Mar del Plata, Península Valdés y el Agujero Azul hasta 3.600 m.">
 <meta name="twitter:image" content="https://soyotrokevin.github.io/mar-argentino/preview.jpg">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23072824' stroke='%23ffffff' stroke-opacity='.25' stroke-width='2'/%3E%3Cpath d='M10 34q11-10 22 0t22 0' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpath d='M14 44q9-7 18 0t18 0' fill='none' stroke='%239be8d8' stroke-width='2.5' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Mar Argentino 3D — Expedición al Fondo Marino y Cañón de Mar del Plata",
+  "inLanguage": "es-AR",
+  "url": "https://soyotrokevin.github.io/mar-argentino/",
+  "image": "https://soyotrokevin.github.io/mar-argentino/preview.jpg",
+  "genre": ["Educativo", "Simulación", "Exploración submarina"],
+  "gamePlatform": "Web Browser",
+  "applicationCategory": "Game",
+  "isAccessibleForFree": true,
+  "description": "Experiencia interactiva en 3D para pilotear un robot submarino (ROV) desde la superficie hasta el lecho abisal del Mar Argentino, recorriendo Península Valdés, el Cañón de Mar del Plata y el Agujero Azul para observar y catalogar 14 especies de fauna marina y de aguas profundas.",
+  "keywords": "Mar Argentino, cañón submarino de Mar del Plata, talud continental, expedición mar profundo, robot submarino ROV, fauna abisal, corales fríos, Península Valdés, Agujero Azul",
+  "about": [
+    "Mar Argentino",
+    "Cañón Submarino de Mar del Plata",
+    "Península Valdés",
+    "Agujero Azul",
+    "Talud Continental",
+    "Fauna abisal y marina"
+  ]
+}
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LC75PSTKD8"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -609,23 +638,286 @@
   }
   #reset-pad { padding: 5px 11px; font-size: 11px; color: var(--ink-soft); }
 
-  #initial-actions { text-align: center; max-width: 390px; margin: 0 auto; }
+  .card.is-map-mode { max-width: 740px; padding: 24px 26px; }
+  #initial-actions { text-align: center; max-width: 100%; margin: 0 auto; }
+  .map-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    text-align: left;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
   #initial-actions .intro-kicker {
     color: var(--ink-soft);
-    font-size: 11px;
+    font-size: 10.5px;
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    margin-bottom: 6px;
+    margin-bottom: 3px;
   }
-  #initial-actions h1 { margin: 0 0 10px; }
-  #initial-actions p { margin: 0 0 22px; }
-  #initial-actions .start-options { display: grid; gap: 10px; }
+  #initial-actions h1 { margin: 0 0 4px; font-size: 30px; }
+  .map-top-sub { margin: 0 !important; font-size: 13px; color: rgba(255, 255, 255, 0.76); }
+  .global-progress-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: rgba(111, 229, 165, 0.12);
+    border: 1px solid rgba(111, 229, 165, 0.36);
+    color: #c8fce0;
+    font-size: 11.5px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .global-progress-pill strong { color: #ffffff; font-weight: 600; }
+
+  .map-explorer {
+    display: grid;
+    grid-template-columns: 268px minmax(0, 1fr);
+    gap: 18px;
+    text-align: left;
+    align-items: stretch;
+  }
+  .map-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .mar-map-wrap {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(165, 234, 221, 0.22);
+    background: linear-gradient(170deg, #07222c 0%, #04131c 65%, #020a10 100%);
+    box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.45);
+  }
+  #mar-map-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .map-land {
+    fill: #17272e;
+    stroke: rgba(165, 234, 221, 0.34);
+    stroke-width: 1.1;
+    stroke-linejoin: round;
+  }
+  .map-shelf {
+    fill: rgba(25, 92, 86, 0.24);
+    stroke: rgba(139, 228, 219, 0.2);
+    stroke-width: 0.9;
+    stroke-dasharray: 3 3;
+  }
+  .map-isobath {
+    fill: none;
+    stroke: rgba(120, 200, 220, 0.16);
+    stroke-width: 0.8;
+    stroke-dasharray: 2 3;
+  }
+  .map-grid-line {
+    stroke: rgba(255, 255, 255, 0.05);
+    stroke-width: 0.6;
+  }
+  .map-sea-label {
+    fill: rgba(190, 230, 230, 0.32);
+    font-size: 7.5px;
+    letter-spacing: 0.18em;
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+  }
+  .map-pin { cursor: pointer; outline: none; }
+  .map-pin .pin-pulse {
+    fill: rgba(111, 229, 165, 0.18);
+    stroke: rgba(111, 229, 165, 0.55);
+    stroke-width: 1;
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .map-pin.is-active .pin-pulse {
+    opacity: 1;
+    animation: pinPulse 2.1s ease-out infinite;
+  }
+  @keyframes pinPulse {
+    0% { transform: scale(0.8); opacity: 0.85; }
+    100% { transform: scale(2.15); opacity: 0; }
+  }
+  .map-pin .pin-ring {
+    fill: rgba(7, 28, 36, 0.85);
+    stroke: rgba(255, 255, 255, 0.55);
+    stroke-width: 1.4;
+    transition: all 0.18s ease;
+  }
+  .map-pin .pin-core {
+    fill: #9be8d8;
+    transition: all 0.18s ease;
+  }
+  .map-pin:hover .pin-ring, .map-pin:focus-visible .pin-ring {
+    stroke: #ffffff;
+    stroke-width: 2;
+  }
+  .map-pin.is-active .pin-ring {
+    fill: #0f4739;
+    stroke: #83f2ab;
+    stroke-width: 2;
+  }
+  .map-pin.is-active .pin-core {
+    fill: #ffffff;
+  }
+  .map-pin .pin-tag-bg {
+    fill: rgba(4, 15, 21, 0.86);
+    stroke: rgba(255, 255, 255, 0.22);
+    stroke-width: 0.8;
+  }
+  .map-pin.is-active .pin-tag-bg {
+    fill: rgba(14, 52, 43, 0.96);
+    stroke: #72eda3;
+  }
+  .map-pin .pin-tag-text {
+    fill: #e8f8f5;
+    font-size: 8.5px;
+    font-weight: 500;
+    font-family: var(--font-sans);
+  }
+  .map-pin .pin-tag-count {
+    fill: #83f2ab;
+    font-size: 7.5px;
+    font-family: var(--font-sans);
+  }
+
+  .zone-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  #initial-actions .zone-tab {
+    min-height: 36px;
+    padding: 6px 6px;
+    font-size: 11px;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--ink-soft);
+    border-radius: 7px;
+  }
+  #initial-actions .zone-tab.is-active {
+    background: rgba(111, 229, 165, 0.16);
+    border-color: #72eda3;
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .zone-detail {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .zone-detail-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+  }
+  .zone-region {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #9be8d8;
+  }
+  .zone-depth-pill {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .zone-detail h2 {
+    margin: 0 0 6px;
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 1.15;
+    color: #ffffff;
+  }
+  .zone-detail p.zone-desc {
+    margin: 0 0 10px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  .zone-species-head {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 7px;
+  }
+  .zone-species-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 5px;
+    margin-bottom: 4px;
+  }
+  .zone-sp-chip {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: rgba(4, 16, 22, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.82);
+  }
+  .zone-sp-chip.is-discovered {
+    background: rgba(20, 74, 56, 0.48);
+    border-color: rgba(99, 214, 152, 0.55);
+    color: #e9fff2;
+  }
+  .zone-sp-chip svg {
+    width: 24px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.85;
+  }
+  .zone-sp-chip .sp-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .zone-sp-chip .sp-badge {
+    font-size: 10px;
+    color: var(--ink-dim);
+  }
+  .zone-sp-chip.is-discovered .sp-badge { color: #83f2ab; font-weight: 500; }
+
+  #initial-actions .start-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 6px;
+  }
   #initial-actions button {
     width: 100%;
-    min-height: 48px;
+    min-height: 44px;
     border-radius: 8px;
-    font-size: 13px;
-    letter-spacing: 0.04em;
+    font-size: 12.5px;
+    letter-spacing: 0.03em;
   }
   #initial-actions #start {
     background: #ffffff;
@@ -647,6 +939,17 @@
     border-color: rgba(255, 255, 255, 0.55);
   }
   #initial-actions button:focus-visible, .controls button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  @media (max-width: 680px) {
+    .card.is-map-mode { padding: 18px 16px; }
+    .map-explorer { grid-template-columns: 1fr; gap: 12px; }
+    .mar-map-wrap { max-width: 300px; margin: 0 auto; width: 100%; }
+    #initial-actions .start-options { grid-template-columns: 1fr; }
+  }
+  .pause-zone-tag {
+    font-size: 11px;
+    color: #9be8d8;
+    margin-top: 2px;
+  }
 
   #help2 {
     display: grid; place-items: center; position: absolute; pointer-events: auto;
@@ -707,7 +1010,7 @@
     background: #0c2129; border-color: #91b4b132; color: #a1b8bb; text-align: center;
     font-size: 12px;
   }
-  .collection-dock .spec-slot[data-kind="whale"] {
+  .collection-dock .spec-slot:first-of-type {
     grid-column: span 2; flex-direction: row; gap: 14px;
   }
   .collection-dock .spec-slot .slot-dot {
@@ -717,7 +1020,7 @@
     display: block; width: 50px; height: 42px; fill: none; stroke: currentColor;
     stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; opacity: .8;
   }
-  .collection-dock .spec-slot[data-kind="whale"] .species-icon { width: 77px; }
+  .collection-dock .spec-slot:first-of-type .species-icon { width: 68px; }
   .collection-dock .spec-slot.unlocked {
     background: linear-gradient(150deg, #17664c, #0d3d32); color: #e9fff2;
     border-color: #63d698; box-shadow: inset 0 0 18px #72eda31a;
@@ -828,6 +1131,13 @@
 </head>
 <body>
 <canvas id="c"></canvas>
+<noscript>
+  <main style="max-width:720px;margin:48px auto;padding:24px;font-family:system-ui,sans-serif;color:#eef7f5;background:#04161c;border-radius:12px;">
+    <h1>Mar Argentino 3D — Expedición al Fondo Marino y Cañón de Mar del Plata</h1>
+    <p>Exploración submarina interactiva en 3D desde la superficie del Atlántico Sur hasta el lecho marino abisal a 3.600 metros de profundidad. Piloteá un vehículo submarino operado remotamente (ROV) por tres locaciones del Mar Argentino: Península Valdés, el Cañón Submarino de Mar del Plata y el Agujero Azul.</p>
+    <p>Activá JavaScript en tu navegador para iniciar la inmersión, iluminar corales de aguas frías, observar fauna abisal y catalogar las 14 especies marinas en 3D.</p>
+  </main>
+</noscript>
 <div class="lens-vignette"></div>
 <div id="flash-overlay"></div>
 
@@ -856,7 +1166,7 @@
     </div>
   </div>
 
-  <div class="notice" id="notice"><b>Descendé hacia lo desconocido</b><br>Observá la vida y registrá tus hallazgos.</div>
+  <div class="notice" id="notice"><b>Iniciá la expedición al mar profundo</b><br>Explorá la fauna del fondo marino con tu vehículo ROV y registrá tus hallazgos.</div>
 
   <div class="bottom">
     <div class="bitacora-box">
@@ -865,24 +1175,17 @@
         <button id="journal-toggle" type="button" aria-expanded="false" aria-controls="collection-dock"><span>Catálogo</span></button>
         <span id="count" class="value">0 / 7</span>
       </div>
-      <span id="status">Explorá la superficie verdosa y descendé hacia el abismo</span>
+      <span id="status">Piloteá tu vehículo submarino desde la superficie hasta el fondo del Mar Argentino</span>
       <div id="journal-backdrop" class="journal-backdrop" aria-hidden="true"></div>
       <div class="collection-dock" id="collection-dock">
         <header class="journal-header">
           <div class="journal-heading">
             <h2 id="journal-title">Catálogo</h2>
-            <span id="journal-progress-label">0 / 7 registradas</span>
+            <span id="journal-progress-label">0 / 5 registradas</span>
           </div>
           <button id="journal-close" type="button" aria-label="Cerrar catálogo">×</button>
-          <progress id="journal-progress" value="0" max="7" aria-label="Especies registradas"></progress>
+          <progress id="journal-progress" value="0" max="5" aria-label="Especies registradas"></progress>
         </header>
-        <button type="button" class="spec-slot" data-kind="whale"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 70 46" aria-hidden="true"><path d="M5 26c1-7 9-11 19-9 11 2 17 7 30 2l3-5c4-2 8-2 11-1-2 3-5 5-8 7 1 2 3 4 5 5-4 1-7 1-11-2-11 9-38 13-47 6ZM26 28c0 3-2 6-5 8 5 0 10-3 13-8M14 23h.2"/></svg><span>Ballena</span></button>
-        <button type="button" class="spec-slot" data-kind="jelly"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 48 46" aria-hidden="true"><path d="M7 23C7 12 15 6 24 6s17 6 17 17c-6 5-27 5-34 0ZM12 24c0 5 5 6 4 12l-1 4m7-14c-3 6 4 7 4 14m7-14c2 3-5 9-2 15M15 19c2-4 5-7 9-8"/></svg><span>Medusa</span></button>
-        <button type="button" class="spec-slot" data-kind="squid"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 48 46" aria-hidden="true"><path d="M24 5c6 6 10 13 8 21-4 3-12 3-16 0-2-8 2-15 8-21Zm-4 5-9 11 5 2m12-13 9 11-5 2M18 28c-3 4-5 7-2 12m6-11c-2 5 1 7-1 13m5-13c3 5-1 7 2 12m3-13c5 3 5 7 4 11"/></svg><span>Calamar</span></button>
-        <button type="button" class="spec-slot" data-kind="fish"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 48 46" aria-hidden="true"><path d="M5 23c7-10 20-12 31-3l8-6v18l-8-6c-11 9-24 7-31-3Zm13-8 5-5 7 6m-10 6c2 2 2 5 0 7m-7-7h.2"/></svg><span>Pez</span></button>
-        <button type="button" class="spec-slot" data-kind="coral"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 48 46" aria-hidden="true"><path d="M24 40V12m0 19c-4-5-10-5-13-10l-1-8m14 12c6-5 11-7 13-15m-4 8 7 1m-25 6-8-1m17-7-6-6V6m6 9 5-6V5M14 40h20"/></svg><span>Coral</span></button>
-        <button type="button" class="spec-slot" data-kind="star"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 48 46" aria-hidden="true"><path d="M24 4c2 0 4 11 6 13 2 1 13-1 14 1s-8 8-9 10c0 3 5 12 3 14s-11-6-14-6-12 8-14 6 3-11 3-14C12 26 3 20 4 18s12 0 14-1c2-2 4-13 6-13Zm0 16v7m-3-3h6"/></svg><span>Estrella</span></button>
-        <button type="button" class="spec-slot" data-kind="cucumber"><span class="slot-dot"></span><svg class="species-icon" viewBox="0 0 48 46" aria-hidden="true"><path d="M5 28c0-5 8-9 14-10 8-2 18-4 23 2 4 5-1 10-8 12l-10 2c-10 2-19 0-19-6Zm5 4-1 5m7-2v4m7-4 1 4m7-6 2 4m4-6 3 4M16 24h.2m7-2h.2m9-2h.2m3 6h.2"/></svg><span>Holoturia</span></button>
       </div>
     </div>
 
@@ -924,19 +1227,109 @@
 </aside>
 
 <div class="modal" id="modal">
-  <div class="card">
+  <div class="card is-map-mode">
     <div id="initial-actions">
-      <div class="intro-kicker">Exploración Submarina</div>
-      <h1>Mar Argentino</h1>
-      <p>Descendé a lo desconocido y descubrí la vida que habita en sus profundidades.</p>
-      <div class="start-options">
-        <button id="start" type="button">Iniciar misión</button>
-        <button id="start-free" type="button">Exploración libre</button>
+      <div class="map-top-bar">
+        <div>
+          <div class="intro-kicker">Expedición Submarina 3D · Talud Continental y Plataforma</div>
+          <h1>Mar Argentino</h1>
+          <p class="map-top-sub">Piloteá un robot submarino (ROV) por el fondo del Mar Argentino: elegí entre Península Valdés, el Cañón de Mar del Plata o el Agujero Azul para descubrir su fauna marina y abisal.</p>
+        </div>
+        <div class="global-progress-pill" id="global-progress-pill">
+          <span>Registro global</span>
+          <strong id="global-discovered-count">0 / 14</strong>
+        </div>
+      </div>
+
+      <div class="map-explorer">
+        <div class="map-panel">
+          <div class="mar-map-wrap">
+            <svg id="mar-map-svg" viewBox="0 0 260 320" role="group" aria-label="Mapa interactivo de zonas del Mar Argentino">
+              <line class="map-grid-line" x1="0" y1="70" x2="260" y2="70"/>
+              <line class="map-grid-line" x1="0" y1="140" x2="260" y2="140"/>
+              <line class="map-grid-line" x1="0" y1="210" x2="260" y2="210"/>
+              <line class="map-grid-line" x1="0" y1="280" x2="260" y2="280"/>
+              <line class="map-grid-line" x1="70" y1="0" x2="70" y2="320"/>
+              <line class="map-grid-line" x1="140" y1="0" x2="140" y2="320"/>
+              <line class="map-grid-line" x1="210" y1="0" x2="210" y2="320"/>
+
+              <path class="map-shelf" d="M0,0 L198,0 C186,38 176,68 164,98 C154,126 146,154 140,184 C146,216 174,234 176,258 C176,282 146,304 134,320 L0,320 Z"/>
+              <path class="map-isobath" d="M214,0 C200,44 188,76 176,108 C166,134 156,162 152,192 C164,224 192,240 192,268 C190,292 168,308 156,320"/>
+              <path class="map-isobath" d="M236,0 C224,52 212,92 198,132 C186,166 184,200 202,238 C216,268 206,298 192,320"/>
+
+              <path class="map-land" d="M0,0 L126,0 L118,12 L132,20 L152,32 L150,48 L134,64 L118,76 L98,80 L102,94 L94,104 L106,118 L112,130 L106,138 L94,138 L88,150 L78,168 L84,184 L74,196 L70,218 L64,240 L60,262 L76,280 L84,296 L64,304 L42,306 L30,320 L0,320 Z"/>
+              <path class="map-land" d="M132,250 L144,246 L152,252 L144,258 L132,255 Z"/>
+              <path class="map-land" d="M153,248 L164,246 L166,254 L156,257 Z"/>
+
+              <text class="map-sea-label" x="192" y="156" transform="rotate(-72 192 156)">Talud</text>
+              <text class="map-sea-label" x="218" y="218" transform="rotate(-72 218 218)">Abismo</text>
+
+              <g class="map-pin" data-zone="canon" transform="translate(178, 70)" tabindex="0" role="button" aria-label="Seleccionar Cañón de Mar del Plata">
+                <circle class="pin-pulse" r="9"/>
+                <circle class="pin-ring" r="7.5"/>
+                <circle class="pin-core" r="3"/>
+                <g transform="translate(-76, -28)">
+                  <rect class="pin-tag-bg" width="124" height="17" rx="4"/>
+                  <text class="pin-tag-text" x="6" y="11.5">Cañón MdP</text>
+                  <text class="pin-tag-count" data-pin-count="canon" x="118" y="11.5" text-anchor="end">0/5</text>
+                </g>
+              </g>
+
+              <g class="map-pin is-active" data-zone="valdes" transform="translate(118, 134)" tabindex="0" role="button" aria-label="Seleccionar Península Valdés">
+                <circle class="pin-pulse" r="9"/>
+                <circle class="pin-ring" r="7.5"/>
+                <circle class="pin-core" r="3"/>
+                <g transform="translate(12, -8.5)">
+                  <rect class="pin-tag-bg" width="118" height="17" rx="4"/>
+                  <text class="pin-tag-text" x="6" y="11.5">Península Valdés</text>
+                  <text class="pin-tag-count" data-pin-count="valdes" x="112" y="11.5" text-anchor="end">0/7</text>
+                </g>
+              </g>
+
+              <g class="map-pin" data-zone="agujero" transform="translate(148, 188)" tabindex="0" role="button" aria-label="Seleccionar Agujero Azul">
+                <circle class="pin-pulse" r="9"/>
+                <circle class="pin-ring" r="7.5"/>
+                <circle class="pin-core" r="3"/>
+                <g transform="translate(-52, 12)">
+                  <rect class="pin-tag-bg" width="106" height="17" rx="4"/>
+                  <text class="pin-tag-text" x="6" y="11.5">Agujero Azul</text>
+                  <text class="pin-tag-count" data-pin-count="agujero" x="100" y="11.5" text-anchor="end">0/5</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="zone-tabs" role="tablist" aria-label="Zonas de exploración">
+            <button type="button" class="zone-tab is-active" data-zone="valdes">Valdés</button>
+            <button type="button" class="zone-tab" data-zone="canon">Cañón MdP</button>
+            <button type="button" class="zone-tab" data-zone="agujero">Agujero Azul</button>
+          </div>
+        </div>
+
+        <div class="zone-detail">
+          <div>
+            <div class="zone-detail-meta">
+              <span class="zone-region" id="map-zone-region">Plataforma Costera · Chubut</span>
+              <span class="zone-depth-pill" id="map-zone-depth">0 – 140 m</span>
+            </div>
+            <h2 id="map-zone-name">Península Valdés</h2>
+            <p class="zone-desc" id="map-zone-desc">Aguas costeras someras, templadas y luminosas sobre restingas rocosas escalonadas y canaletas de arena con kelp, pejerreyes, salmones, meros, ballenas y delfines.</p>
+            <div class="zone-species-head">Especies de la zona</div>
+            <div class="zone-species-list" id="map-zone-species"></div>
+          </div>
+
+          <div class="start-options">
+            <button id="start" type="button">Iniciar misión</button>
+            <button id="start-free" type="button">Exploración libre</button>
+          </div>
+        </div>
       </div>
     </div>
     <div id="pause-actions" hidden>
       <div class="settings-head">
-        <div class="eyebrow">Ajustes</div>
+        <div>
+          <div class="eyebrow">Ajustes</div>
+          <div class="pause-zone-tag" id="pause-zone-label">Península Valdés</div>
+        </div>
         <div class="settings-tabs">
           <button id="tab-btn-general" type="button" class="is-active">Controles</button>
           <button id="tab-btn-joystick" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="5"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r=".8"/><circle cx="17.5" cy="13" r=".8"/></svg>Joystick</button>
@@ -946,7 +1339,7 @@
       <div id="settings-general">
         <p class="key-guide"><b>W / S</b> avanzar y retroceder · <b>A / D</b> girar<br><b>↓ / ↑</b> descender y ascender · <b>L</b> luces · <b>E</b> registrar · <b>M</b> sonido · <b>Esc</b> ajustes</p>
         <button id="goto-joystick" type="button" class="text-link-btn">Ver diagrama y configurar joystick →</button>
-        <small>Modelos 3D: Ballena Franca Austral por DigitalLife3D (CC-BY-NC-4.0); Medusa Cristal por n- (CC-BY-4.0); Pez por Microsoft / Khronos Group (CC0); Coral por Sharon Kunne (CC-BY-4.0); Estrella de mar por kodai100 (CC-BY-4.0).</small>
+        <small>Modelos 3D: Ballena Franca Austral por DigitalLife3D (CC-BY-NC-4.0); Delfín por CARI'MAM (CC-BY-NC-SA-4.0); Pejerreyes por 7PLUS (CC-BY-4.0); Salmón por GoldenZtuff (CC-BY-4.0); Mero por Arrangemonk (CC-BY-4.0); Medusa Cristal por n- (CC-BY-4.0); Pez por Microsoft / Khronos Group (CC0); Raya y Pulpo por dandi (CC-BY-4.0); Coral por Sharon Kunne (CC-BY-4.0); Estrella de mar por kodai100 (CC-BY-4.0); Cangrejo por Bohdan Lvov (CC-BY-4.0).</small>
       </div>
 
       <div id="settings-joystick" hidden>
@@ -992,7 +1385,7 @@
       <div class="modal-actions">
         <button id="resume" type="button" class="primary-action">Continuar</button>
         <button id="restart-dive" type="button">Reiniciar</button>
-        <button id="back-menu" type="button">Menú principal</button>
+        <button id="back-menu" type="button">Mapa de zonas</button>
       </div>
     </div>
   </div>
@@ -1000,13 +1393,13 @@
 
 <div class="modal hidden" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title">
   <div class="card">
-    <div class="eyebrow">Fin de la inmersión</div>
+    <div class="eyebrow" id="result-zone-badge">Fin de la inmersión</div>
     <h1 id="result-title"></h1>
     <p id="result-message"></p>
     <div class="modal-actions">
       <button id="restart" type="button" class="primary-action">Reiniciar</button>
       <button id="share-result" type="button">Compartir</button>
-      <button id="result-menu" type="button">Menú principal</button>
+      <button id="result-menu" type="button">Mapa de zonas</button>
     </div>
     <p class="key-guide">Joystick: presioná A para reiniciar.</p>
   </div>
@@ -1017,6 +1410,13 @@
 <script src="./models/jellyfish_bundle.js"></script>
 <script src="./models/coral_bundle.js"></script>
 <script src="./models/starfish_bundle.js"></script>
+<script src="./models/dolphin_bundle.js"></script>
+<script src="./models/ray_bundle.js"></script>
+<script src="./models/crab_bundle.js"></script>
+<script src="./models/octopus_bundle.js"></script>
+<script src="./models/pejerrey_bundle.js"></script>
+<script src="./models/salmon_bundle.js"></script>
+<script src="./models/mero_bundle.js"></script>
 <script>
 const $ = s => document.querySelector(s);
 const canvas = $('#c');
@@ -1562,6 +1962,8 @@ const cucumberNormalTex = makeNormalMapFromHeight((u, v) => {
 // 4. MAIN THREE.JS SCENE, ROV LIGHTS, VOLUMETRIC CONES & LASER SCALERS
 // ---------------------------------------------------------------------------
 const SURFACE_Y = 185;
+let zoneWaveAmp = 0.72;
+let terrainZone = 'valdes';
 function stokes(s, peak) {
   return s + peak * (s * s - 0.5);
 }
@@ -1571,15 +1973,16 @@ function getWaveHeight(x, z, t) {
   const s3 = Math.sin(x * 0.34 - z * 0.26 + t * 1.55);
   const s4 = Math.sin(x * 0.62 + z * 0.48 - t * 2.15);
   const s5 = Math.sin(x * -0.85 + z * 0.72 + t * 2.65);
-  return SURFACE_Y
-    + stokes(s1, 0.24) * 0.28
+  const wave = stokes(s1, 0.24) * 0.28
     + stokes(s2, 0.24) * 0.20
     + stokes(s3, 0.28) * 0.14
     + stokes(s4, 0.30) * 0.085
     + stokes(s5, 0.30) * 0.052;
+  return SURFACE_Y + wave * zoneWaveAmp;
 }
 
 const GLSL_OCEAN_HEIGHT = `
+  uniform float uWaveAmp;
   float stokesWave(float s, float peak) {
     return s + peak * (s * s - 0.5);
   }
@@ -1589,12 +1992,12 @@ const GLSL_OCEAN_HEIGHT = `
     float s3 = sin(p.x * 0.34 - p.y * 0.26 + t * 1.55);
     float s4 = sin(p.x * 0.62 + p.y * 0.48 - t * 2.15);
     float s5 = sin(p.x * -0.85 + p.y * 0.72 + t * 2.65);
-    return 185.0
-      + stokesWave(s1, 0.24) * 0.28
+    float wave = stokesWave(s1, 0.24) * 0.28
       + stokesWave(s2, 0.24) * 0.20
       + stokesWave(s3, 0.28) * 0.14
       + stokesWave(s4, 0.30) * 0.085
       + stokesWave(s5, 0.30) * 0.052;
+    return 185.0 + wave * uWaveAmp;
   }
 `;
 
@@ -1630,8 +2033,13 @@ const skyMat = new THREE.ShaderMaterial({
   depthWrite: false,
   uniforms: {
     uTime: { value: 0 },
+    uWaveAmp: { value: 0.72 },
     uSunDir: { value: SUN_DIR },
-    uWaterBg: { value: new THREE.Color(0x0d3d35) }
+    uWaterBg: { value: new THREE.Color(0x0d3d35) },
+    uZenithCol: { value: new THREE.Color(0x1d4e75) },
+    uMidSkyCol: { value: new THREE.Color(0x46799c) },
+    uHorizonCol: { value: new THREE.Color(0xbcd4dc) },
+    uSunCol: { value: new THREE.Color(0xfff5e0) }
   },
   vertexShader: `
     varying vec3 vWorldPos;
@@ -1645,6 +2053,10 @@ const skyMat = new THREE.ShaderMaterial({
     uniform float uTime;
     uniform vec3 uSunDir;
     uniform vec3 uWaterBg;
+    uniform vec3 uZenithCol;
+    uniform vec3 uMidSkyCol;
+    uniform vec3 uHorizonCol;
+    uniform vec3 uSunCol;
     varying vec3 vWorldPos;
 
     ${GLSL_OCEAN_HEIGHT}
@@ -1690,19 +2102,16 @@ const skyMat = new THREE.ShaderMaterial({
       float y = dir.y;
       float horizonY = max(y, 0.0);
 
-      vec3 zenithCol = vec3(0.16, 0.32, 0.49);
-      vec3 midSkyCol = vec3(0.38, 0.56, 0.72);
-      vec3 horizonCol = vec3(0.73, 0.80, 0.84);
-      vec3 seaMistCol = vec3(0.46, 0.57, 0.64);
+      vec3 seaMistCol = uHorizonCol * 0.68;
 
-      vec3 skyCol = mix(horizonCol, midSkyCol, smoothstep(0.0, 0.34, horizonY));
-      skyCol = mix(skyCol, zenithCol, smoothstep(0.28, 0.92, horizonY));
+      vec3 skyCol = mix(uHorizonCol, uMidSkyCol, smoothstep(0.0, 0.34, horizonY));
+      skyCol = mix(skyCol, uZenithCol, smoothstep(0.28, 0.92, horizonY));
 
       float sunDot = max(0.0, dot(dir, normalize(uSunDir)));
-      float mieHalo = pow(sunDot, 7.0) * 0.26 + pow(sunDot, 55.0) * 0.32;
+      float mieHalo = pow(sunDot, 7.0) * 0.28 + pow(sunDot, 55.0) * 0.34;
       float sunCorona = pow(sunDot, 180.0) * 1.45;
       float sunDisc = smoothstep(0.9992, 0.99985, sunDot);
-      skyCol += vec3(1.0, 0.93, 0.80) * (mieHalo + sunCorona);
+      skyCol += uSunCol * (mieHalo + sunCorona);
 
       // Stratocumulus & high cirrus cloud deck projected smoothly into sky hemisphere
       vec2 cloudUv = dir.xz / max(0.065, y + 0.045);
@@ -1716,16 +2125,16 @@ const skyMat = new THREE.ShaderMaterial({
       // Sunlit cloud rims vs cool maritime cloud bases
       float sunOffsetDensity = fbmCloud((cloudUv - uSunDir.xz * 0.08) * 0.38 + wind);
       float litEdge = clamp(0.58 + (baseCloud - sunOffsetDensity) * 3.2 + pow(sunDot, 3.0) * 0.35, 0.0, 1.0);
-      vec3 cloudDark = vec3(0.42, 0.49, 0.56);
-      vec3 cloudBright = vec3(0.95, 0.96, 0.97) + vec3(0.18, 0.14, 0.08) * pow(sunDot, 6.0);
+      vec3 cloudDark = mix(vec3(0.36, 0.43, 0.50), uHorizonCol * 0.58, 0.45);
+      vec3 cloudBright = mix(vec3(0.94, 0.96, 0.98), uSunCol, 0.35 * pow(sunDot, 4.0) + 0.12);
       vec3 cloudCol = mix(cloudDark, cloudBright, litEdge);
 
-      skyCol += vec3(1.0, 0.97, 0.88) * sunDisc * (1.0 - cloudDensity * 0.85) * 1.8;
+      skyCol += uSunCol * sunDisc * (1.0 - cloudDensity * 0.85) * 1.8;
       skyCol = mix(skyCol, cloudCol, cloudDensity);
-      skyCol = mix(skyCol, horizonCol, pow(1.0 - smoothstep(0.0, 0.12, horizonY), 2.2) * 0.75);
+      skyCol = mix(skyCol, uHorizonCol, pow(1.0 - smoothstep(0.0, 0.12, horizonY), 2.2) * 0.75);
 
       if (y < 0.0) {
-        skyCol = mix(horizonCol, seaMistCol, smoothstep(0.0, -0.22, y));
+        skyCol = mix(uHorizonCol, seaMistCol, smoothstep(0.0, -0.22, y));
       }
       gl_FragColor = vec4(skyCol, 1.0);
     }
@@ -1773,8 +2182,14 @@ const oceanMat = new THREE.ShaderMaterial({
   side: THREE.DoubleSide,
   uniforms: {
     uTime: { value: 0 },
+    uWaveAmp: { value: 0.72 },
     uSurfaceLight: { value: 1 },
-    uSunDir: { value: SUN_DIR }
+    uSunDir: { value: SUN_DIR },
+    uZenithCol: { value: new THREE.Color(0x1d4e75) },
+    uHorizonCol: { value: new THREE.Color(0xbcd4dc) },
+    uSunCol: { value: new THREE.Color(0xfff5e0) },
+    uWaterBodyDeep: { value: new THREE.Color(0x031819) },
+    uWaterBodyShallow: { value: new THREE.Color(0x0a332e) }
   },
   vertexShader: `
     uniform float uTime;
@@ -1787,7 +2202,7 @@ const oceanMat = new THREE.ShaderMaterial({
       vec4 wp = modelMatrix * vec4(position, 1.0);
       float dist = length(wp.xz - cameraPosition.xz);
       float damp = 1.0 - smoothstep(280.0, 800.0, dist);
-      float chop6 = sin(wp.x * 1.45 - wp.z * 1.15 + uTime * 3.3) * 0.032 * exp(-dist * 0.03);
+      float chop6 = sin(wp.x * 1.45 - wp.z * 1.15 + uTime * 3.3) * 0.032 * uWaveAmp * exp(-dist * 0.03);
       float dispH = (evalOceanHeight(wp.xz, uTime) - 185.0 + chop6) * damp;
       wp.y += dispH;
       vWaveH = dispH;
@@ -1797,8 +2212,14 @@ const oceanMat = new THREE.ShaderMaterial({
   `,
   fragmentShader: `
     uniform float uTime;
+    uniform float uWaveAmp;
     uniform float uSurfaceLight;
     uniform vec3 uSunDir;
+    uniform vec3 uZenithCol;
+    uniform vec3 uHorizonCol;
+    uniform vec3 uSunCol;
+    uniform vec3 uWaterBodyDeep;
+    uniform vec3 uWaterBodyShallow;
     varying vec3 vWorldPos;
     varying float vWaveH;
 
@@ -1840,8 +2261,8 @@ const oceanMat = new THREE.ShaderMaterial({
       float d5 = stokesDeriv(p5, 0.30).y * 0.052;
       float d6 = cos(p6) * 0.032 * exp(-dist * 0.03);
 
-      float dhdx = d1 * 0.16 + d2 * -0.11 + d3 * 0.34 + d4 * 0.62 + d5 * -0.85 + d6 * 1.45;
-      float dhdz = d1 * 0.07 + d2 * 0.21  + d3 * -0.26 + d4 * 0.48 + d5 * 0.72  + d6 * -1.15;
+      float dhdx = (d1 * 0.16 + d2 * -0.11 + d3 * 0.34 + d4 * 0.62 + d5 * -0.85 + d6 * 1.45) * uWaveAmp;
+      float dhdz = (d1 * 0.07 + d2 * 0.21  + d3 * -0.26 + d4 * 0.48 + d5 * 0.72  + d6 * -1.15) * uWaveAmp;
 
       // Multi-octave drifted wind capillary ripples with finite-difference gradient (natural far attenuation)
       float ripAtten = exp(-dist * 0.0055);
@@ -1860,12 +2281,12 @@ const oceanMat = new THREE.ShaderMaterial({
 
     vec3 sampleSkyColor(vec3 dir, vec3 sunDir) {
       float ry = clamp(dir.y, 0.0, 1.0);
-      vec3 baseSky = mix(vec3(0.73, 0.80, 0.84), vec3(0.18, 0.34, 0.51), smoothstep(0.0, 0.62, ry));
+      vec3 baseSky = mix(uHorizonCol, uZenithCol, smoothstep(0.0, 0.62, ry));
       vec2 cuv = dir.xz / max(0.09, ry + 0.05) + vec2(0.012, 0.007) * uTime;
       float cl = smoothstep(0.48, 0.76, vnoise(cuv * 0.42) * 0.7 + vnoise(cuv * 1.15) * 0.3);
-      baseSky = mix(baseSky, vec3(0.92, 0.94, 0.95), cl * smoothstep(0.02, 0.25, ry) * 0.65);
+      baseSky = mix(baseSky, mix(vec3(0.92, 0.94, 0.95), uSunCol, 0.25), cl * smoothstep(0.02, 0.25, ry) * 0.65);
       float sd = max(0.0, dot(normalize(dir), sunDir));
-      baseSky += vec3(1.0, 0.93, 0.78) * (pow(sd, 10.0) * 0.24 + pow(sd, 90.0) * 0.65);
+      baseSky += uSunCol * (pow(sd, 10.0) * 0.24 + pow(sd, 90.0) * 0.65);
       return baseSky;
     }
 
@@ -1887,22 +2308,22 @@ const oceanMat = new THREE.ShaderMaterial({
         vec3 reflCol = sampleSkyColor(normalize(R), sunDir);
 
         float troughShade = clamp((vWaveH + 0.45) / 1.05, 0.0, 1.0);
-        vec3 waterBody = mix(vec3(0.02, 0.11, 0.14), vec3(0.05, 0.22, 0.23), troughShade);
+        vec3 waterBody = mix(uWaterBodyDeep, uWaterBodyShallow, troughShade);
         float sss = pow(clamp(dot(V, -sunDir + N * 0.65), 0.0, 1.0), 3.0) * smoothstep(-0.05, 0.42, vWaveH);
-        waterBody += vec3(0.06, 0.40, 0.36) * sss * (1.0 - 0.5 * fresnel);
+        waterBody += uWaterBodyShallow * 1.75 * sss * (1.0 - 0.5 * fresnel);
 
         vec3 halfSun = normalize(sunDir + V);
         float glint = pow(max(0.0, dot(N, halfSun)), 240.0) * 2.5 + pow(max(0.0, dot(N, halfSun)), 32.0) * 0.24;
 
-        float crestFoam = smoothstep(0.30, 0.58, vWaveH + (1.0 - N.y) * 0.85) * smoothstep(0.38, 0.72, foamTex);
-        crestFoam *= (1.0 - smoothstep(80.0, 260.0, horizDist));
+        float crestFoam = smoothstep(0.28, 0.56, vWaveH + (1.0 - N.y) * 0.85) * smoothstep(0.38, 0.72, foamTex);
+        crestFoam *= (1.0 - smoothstep(80.0, 260.0, horizDist)) * smoothstep(0.4, 1.25, uWaveAmp + 0.25);
 
         vec3 seaCol = mix(waterBody, reflCol, fresnel);
-        seaCol += vec3(1.0, 0.95, 0.82) * glint;
+        seaCol += uSunCol * glint;
         seaCol = mix(seaCol, vec3(0.84, 0.89, 0.91), crestFoam * 0.72);
 
         float distMist = smoothstep(130.0, 780.0, horizDist);
-        seaCol = mix(seaCol, vec3(0.73, 0.80, 0.84), distMist);
+        seaCol = mix(seaCol, uHorizonCol, distMist);
         gl_FragColor = vec4(seaCol, 0.98);
       } else {
         vec3 ray = normalize(vWorldPos - cameraPosition);
@@ -1911,7 +2332,7 @@ const oceanMat = new THREE.ShaderMaterial({
 
         vec3 skyRefr = sampleSkyColor(normalize(refr + vec3(0.0, 0.08, 0.0)), sunDir) * vec3(0.76, 0.94, 0.92);
         float waveRelief = clamp(0.45 + N.x * 0.9 + N.z * 0.7 - vWaveH * 0.6, 0.0, 1.0);
-        vec3 tirCol = mix(vec3(0.03, 0.15, 0.15), vec3(0.16, 0.50, 0.46), waveRelief);
+        vec3 tirCol = mix(uWaterBodyDeep * 1.4, uWaterBodyShallow * 2.1, waveRelief);
         float underFoam = smoothstep(0.34, 0.62, vWaveH + (1.0 - N.y) * 0.75) * smoothstep(0.42, 0.75, foamTex);
         tirCol = mix(tirCol, vec3(0.48, 0.78, 0.76), underFoam * 0.45);
 
@@ -1936,7 +2357,8 @@ const sunShaftMat = new THREE.ShaderMaterial({
   side: THREE.DoubleSide,
   uniforms: {
     uTime: { value: 0 },
-    uShaftVis: { value: 1 }
+    uShaftVis: { value: 1 },
+    uShaftCol: { value: new THREE.Color(0x72e0cc) }
   },
   vertexShader: `
     varying vec3 vWorldPos;
@@ -1956,6 +2378,7 @@ const sunShaftMat = new THREE.ShaderMaterial({
   fragmentShader: `
     uniform float uTime;
     uniform float uShaftVis;
+    uniform vec3 uShaftCol;
     varying vec3 vWorldPos;
     varying vec3 vNormalView;
     varying vec3 vViewPos;
@@ -1969,7 +2392,7 @@ const sunShaftMat = new THREE.ShaderMaterial({
       float dist = length(vViewPos);
       float distFade = exp(-dist * 0.042) * smoothstep(2.5, 8.0, dist);
       float alpha = caustic * vert * sideEdge * viewAng * distFade * uShaftVis * 0.09;
-      gl_FragColor = vec4(0.45, 0.88, 0.80, alpha);
+      gl_FragColor = vec4(uShaftCol, alpha);
     }
   `
 });
@@ -1999,6 +2422,7 @@ const waterlineMat = new THREE.ShaderMaterial({
   depthWrite: false,
   uniforms: {
     uTime: { value: 0 },
+    uWaveAmp: { value: 0.72 },
     uAirBlend: { value: 0 },
     uWetness: { value: 0 },
     uWaterCol: { value: new THREE.Color(0x0d3d35) }
@@ -2319,9 +2743,34 @@ const lasers = [-0.10, 0.10].map(offsetX => {
 scene.add(camera);
 
 // ---------------------------------------------------------------------------
-// 5. SUBMARINE CANYON TERRAIN, DISPLACED ROCKS & BENTHIC MICRO-FAUNA
+// 5. ZONE-ADAPTIVE SEAFLOOR TERRAIN, DISPLACED ROCKS & BENTHIC ECOSYSTEMS
 // ---------------------------------------------------------------------------
+function valdesRestinga(x, z) {
+  const bands = Math.sin(x * 0.082 + Math.sin(z * 0.045) * 1.55) * 0.55
+    + Math.cos(z * 0.068 - x * 0.028) * 0.45;
+  const n = fbm(x * 0.045 + 7.2, 0, z * 0.045 + 3.1, 3);
+  return THREE.MathUtils.smoothstep(bands + n * 0.85, -0.22, 0.28);
+}
+
 function floor(x, z) {
+  if (terrainZone === 'valdes') {
+    const r = valdesRestinga(x, z);
+    const rawStep = fbm(x * 0.048, 0, z * 0.048, 3) * 2.2 + Math.sin(x * 0.032 - z * 0.024) * 0.85;
+    const terrace = Math.round(rawStep * 1.65) / 1.65;
+    const rockMicro = fbm(x * 0.16, 0, z * 0.16, 3) * 0.46;
+    const sandRipple = Math.sin((x + Math.sin(z * 0.25) * 1.8) * 1.8) * 0.085 * (1 - r);
+    const baseSlope = Math.sin(x * 0.02) * 0.65 + Math.max(0, Math.abs(x) - 36) * 0.05;
+    return baseSlope - 1.85 + r * (1.35 + terrace * 0.62 + rockMicro) + sandRipple;
+  }
+  if (terrainZone === 'agujero') {
+    const basin = -Math.exp(-((x * x + (z + 24) * (z + 24)) / 1400)) * 3.2;
+    const ridges = Math.abs(fbm(x * 0.035 + 4, 0, z * 0.035, 3)) * 7.2;
+    const mound = Math.exp(-(((x - 6) * (x - 6) + (z + 26) * (z + 26)) / 42)) * 2.2
+      + Math.exp(-(((x + 9) * (x + 9) + (z + 18) * (z + 18)) / 36)) * 1.8;
+    const micro = fbm(x * 0.11, 0, z * 0.11, 4) * 1.9;
+    return basin + ridges + mound + micro - 2.6;
+  }
+  // Submarine canyon (Cañón de Mar del Plata)
   const center = Math.sin(z * 0.028) * 14 + Math.cos(z * 0.013) * 8;
   const dx = Math.abs(x - center);
   const wall = Math.max(0, dx - 18);
@@ -2345,30 +2794,8 @@ const ROV_LIMIT = TERRAIN_SIZE / 2 - 32;
 const FAUNA_LIMIT = TERRAIN_SIZE / 2 - 12;
 const groundGeo = new THREE.PlaneGeometry(TERRAIN_SIZE, TERRAIN_SIZE, 220, 220);
 groundGeo.rotateX(-Math.PI / 2);
-{
-  const p = groundGeo.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    p.setY(i, floor(p.getX(i), p.getZ(i)));
-  }
-  groundGeo.computeVertexNormals();
-  const nAttr = groundGeo.attributes.normal;
-  const colors = new Float32Array(p.count * 3);
-  const cFlat = new THREE.Color(0x888371);
-  const cRidge = new THREE.Color(0x9b927a);
-  const cWall = new THREE.Color(0x474f4c);
-  const tmp = new THREE.Color();
-  for (let i = 0; i < p.count; i++) {
-    const ny = nAttr.getY(i);
-    const y = p.getY(i);
-    const slope = Math.max(0, Math.min(1, (0.94 - ny) * 3.5));
-    const crest = Math.max(0, Math.min(1, (y + 1.5) * 0.18));
-    tmp.copy(cFlat).lerp(cRidge, crest * 0.5).lerp(cWall, slope);
-    colors[i * 3] = tmp.r;
-    colors[i * 3 + 1] = tmp.g;
-    colors[i * 3 + 2] = tmp.b;
-  }
-  groundGeo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
-}
+groundGeo.setAttribute('color', new THREE.BufferAttribute(new Float32Array(groundGeo.attributes.position.count * 3), 3));
+
 const groundMat = new THREE.MeshStandardMaterial({
   vertexColors: true,
   map: sedimentAlbedo,
@@ -2390,16 +2817,16 @@ function createRockGeometry(variant) {
     v.fromBufferAttribute(p, i);
     const dir = v.clone().normalize();
     let disp = 1;
-    if (variant === 0) { // Craggy boulder
+    if (variant === 0) {
       disp = 0.85 + fbm(dir.x * 2.2 + 3, dir.y * 2.2, dir.z * 2.2, 4) * 0.42;
       v.multiplyScalar(disp);
       if (v.y < -0.25) v.y *= 0.55;
-    } else if (variant === 1) { // Stratified sedimentary slab
+    } else if (variant === 1) {
       const strata = Math.sin(dir.y * 9.0) * 0.08;
       disp = 0.9 + fbm(dir.x * 1.8 + 11, dir.y * 3.0, dir.z * 1.8, 3) * 0.3 + strata;
       v.multiplyScalar(disp);
       v.y *= 0.48;
-    } else { // Angular talus rock
+    } else {
       const ridge = 1.0 - Math.abs(fbm(dir.x * 2.6 + 21, dir.y * 2.6, dir.z * 2.6, 3));
       v.multiplyScalar(0.65 + ridge * 0.55);
     }
@@ -2418,6 +2845,7 @@ const rockMat = new THREE.MeshStandardMaterial({
 });
 
 const rockMeshes = [];
+const rockLayouts = [];
 const dummy = new THREE.Object3D();
 const heroClearZones = [
   { x: -3, z: -17 },
@@ -2429,7 +2857,7 @@ for (let variant = 0; variant < 3; variant++) {
   const mesh = new THREE.InstancedMesh(createRockGeometry(variant), rockMat, countPerVariant);
   mesh.castShadow = true;
   mesh.receiveShadow = true;
-  const tint = new THREE.Color();
+  const layouts = [];
   for (let i = 0; i < countPerVariant; i++) {
     let rx = (rnd() - 0.5) * 185;
     let rz = (rnd() - 0.5) * 195;
@@ -2439,34 +2867,46 @@ for (let variant = 0; variant < 3; variant++) {
       }
     }
     const s = 0.35 + Math.pow(rnd(), 1.4) * 2.3;
-    const ry = floor(rx, rz);
-    dummy.position.set(rx, ry - s * 0.14, rz);
-    dummy.scale.set(s * (0.9 + rnd() * 0.7), s * (0.45 + rnd() * 0.55), s * (0.9 + rnd() * 0.6));
-    dummy.rotation.set((rnd() - 0.5) * 0.6, rnd() * 6.28, (rnd() - 0.5) * 0.6);
-    dummy.updateMatrix();
-    mesh.setMatrixAt(i, dummy.matrix);
-    tint.setHSL(0.24 + (rnd() - 0.5) * 0.08, 0.08 + rnd() * 0.08, 0.42 + rnd() * 0.24);
-    mesh.setColorAt(i, tint);
+    layouts.push({
+      rx, rz, s,
+      sx: s * (0.9 + rnd() * 0.7),
+      sy: s * (0.45 + rnd() * 0.55),
+      sz: s * (0.9 + rnd() * 0.6),
+      rotX: (rnd() - 0.5) * 0.6,
+      rotY: rnd() * 6.28,
+      rotZ: (rnd() - 0.5) * 0.6,
+      hueOff: (rnd() - 0.5) * 0.08,
+      satOff: rnd() * 0.08,
+      litOff: rnd() * 0.24
+    });
   }
-  mesh.instanceMatrix.needsUpdate = true;
-  if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
   scene.add(mesh);
   rockMeshes.push(mesh);
+  rockLayouts.push(layouts);
 }
 
-// Ambient Benthic Micro-Fauna (Glass Sponges, Sea Pens, Brittle Stars)
+// Zone-specific Benthic Ecosystems (Valdes Kelp Forest, Canyon Sea Pens, Agujero Hydrothermal Vents)
+const valdesBenthicGroup = new THREE.Group();
+const canonBenthicGroup = new THREE.Group();
+const agujeroBenthicGroup = new THREE.Group();
+scene.add(valdesBenthicGroup, canonBenthicGroup, agujeroBenthicGroup);
+
+const zoneBenthicAnchors = [];
 const microFaunaSway = [];
+const kelpSway = [];
+const ventPlumes = [];
+
 {
-  // Glass sponges (Euplectella) — curved flared siliceous basket with helical ridges
+  // Shared Glass Sponges (Euplectella) helper
   const spongeMat = new THREE.MeshPhysicalMaterial({
     color: 0xe3f6f4,
     emissive: 0x0d2b30,
-    emissiveIntensity: 0.25,
+    emissiveIntensity: 0.28,
     roughness: 0.28,
     clearcoat: 0.72,
     iridescence: 0.35,
     transparent: true,
-    opacity: 0.8,
+    opacity: 0.82,
     side: THREE.DoubleSide
   });
   const spongeProf = [];
@@ -2488,6 +2928,111 @@ const microFaunaSway = [];
     spongeBaseGeo.computeVertexNormals();
   }
   const latticeMat = new THREE.MeshBasicMaterial({ color: 0x8be4db, wireframe: true, transparent: true, opacity: 0.28 });
+
+  // 1) Península Valdés: Stepped Tabular Restingas & Patagonian Kelp Forest (Macrocystis pyrifera)
+  const restingaMat = new THREE.MeshStandardMaterial({
+    color: 0x4f5849,
+    normalMap: rockNormal,
+    normalScale: new THREE.Vector2(1.15, 1.15),
+    roughness: 0.92,
+    metalness: 0.04
+  });
+  const restingaSlabGeo = new THREE.CylinderGeometry(1.0, 1.18, 0.42, 8, 2);
+  {
+    const rp = restingaSlabGeo.attributes.position;
+    const rv = new THREE.Vector3();
+    for (let k = 0; k < rp.count; k++) {
+      rv.fromBufferAttribute(rp, k);
+      const ang = Math.atan2(rv.z, rv.x);
+      const ledgeNoise = fbm(rv.x * 1.4 + 5.2, rv.y * 2.5, rv.z * 1.4 + 2.7, 3);
+      const radialStretch = 0.85 + ledgeNoise * 0.34 + Math.sin(ang * 3.0) * 0.08;
+      rv.x *= radialStretch;
+      rv.z *= radialStretch;
+      if (rv.y > 0.05) rv.y += fbm(rv.x * 1.8, 1.0, rv.z * 1.8, 2) * 0.07;
+      rp.setXYZ(k, rv.x, rv.y, rv.z);
+    }
+    restingaSlabGeo.computeVertexNormals();
+  }
+
+  const pickRestingaSpot = (spreadX, minZ, maxZ, threshold) => {
+    let bestX = (rnd() - 0.5) * spreadX;
+    let bestZ = minZ - rnd() * (maxZ - minZ);
+    let bestR = valdesRestinga(bestX, bestZ);
+    for (let attempt = 0; attempt < 10 && bestR < threshold; attempt++) {
+      const cx = (rnd() - 0.5) * spreadX;
+      const cz = minZ - rnd() * (maxZ - minZ);
+      const cr = valdesRestinga(cx, cz);
+      if (cr > bestR) {
+        bestX = cx;
+        bestZ = cz;
+        bestR = cr;
+      }
+    }
+    return { x: bestX, z: bestZ };
+  };
+
+  for (let i = 0; i < 26; i++) {
+    const { x, z } = pickRestingaSpot(64, 4, 60, 0.42);
+    const outcrop = new THREE.Group();
+    const baseSlab = new THREE.Mesh(restingaSlabGeo, restingaMat);
+    const sx = 1.6 + rnd() * 2.6;
+    const sy = 0.55 + rnd() * 0.55;
+    const sz = 1.3 + rnd() * 2.2;
+    baseSlab.scale.set(sx, sy, sz);
+    baseSlab.rotation.y = rnd() * 6.28;
+    baseSlab.castShadow = true;
+    baseSlab.receiveShadow = true;
+    outcrop.add(baseSlab);
+    if (rnd() > 0.35) {
+      const stepSlab = new THREE.Mesh(restingaSlabGeo, restingaMat);
+      stepSlab.scale.set(sx * (0.52 + rnd() * 0.22), sy * 0.85, sz * (0.52 + rnd() * 0.22));
+      stepSlab.position.set((rnd() - 0.5) * sx * 0.35, sy * 0.34, (rnd() - 0.5) * sz * 0.35);
+      stepSlab.rotation.y = baseSlab.rotation.y + (rnd() - 0.5) * 0.5;
+      stepSlab.castShadow = true;
+      stepSlab.receiveShadow = true;
+      outcrop.add(stepSlab);
+    }
+    valdesBenthicGroup.add(outcrop);
+    zoneBenthicAnchors.push({ mesh: outcrop, x, z, yOff: 0.04, alignNormal: false });
+  }
+
+  const stipeMat = new THREE.MeshStandardMaterial({ color: 0x5f6b2f, roughness: 0.65 });
+  const bladeMat = new THREE.MeshPhysicalMaterial({
+    color: 0x7a8a36,
+    emissive: 0x1a2808,
+    emissiveIntensity: 0.18,
+    roughness: 0.42,
+    clearcoat: 0.3,
+    side: THREE.DoubleSide
+  });
+  const kelpBladeShape = new THREE.Shape();
+  kelpBladeShape.moveTo(0, 0);
+  kelpBladeShape.bezierCurveTo(0.28, 0.35, 0.34, 1.05, 0.06, 1.55);
+  kelpBladeShape.bezierCurveTo(-0.08, 1.15, -0.14, 0.45, 0, 0);
+  const kelpBladeGeo = new THREE.ShapeGeometry(kelpBladeShape, 8);
+
+  for (let i = 0; i < 24; i++) {
+    const { x, z } = pickRestingaSpot(48, 6, 60, 0.40);
+    const h = 4.2 + rnd() * 5.2;
+    const kelp = new THREE.Group();
+    const stipe = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.052, h, 6), stipeMat);
+    stipe.position.y = h * 0.5;
+    kelp.add(stipe);
+    for (let b = 0; b < 7; b++) {
+      const bf = 0.2 + (b / 6) * 0.78;
+      const blade = new THREE.Mesh(kelpBladeGeo, bladeMat);
+      blade.position.set(0, bf * h, 0);
+      blade.rotation.y = b * 1.9 + rnd() * 0.5;
+      blade.rotation.z = 0.52 + (rnd() - 0.5) * 0.2;
+      blade.scale.setScalar(0.58 + (1 - bf * 0.35) * 0.5);
+      kelp.add(blade);
+    }
+    valdesBenthicGroup.add(kelp);
+    zoneBenthicAnchors.push({ mesh: kelp, x, z, yOff: -0.08, alignNormal: false });
+    kelpSway.push({ mesh: kelp, phase: rnd() * 6.28 });
+  }
+
+  // 2) Cañón de Mar del Plata: Glass Sponges, Sea Pens & Brittle Stars
   for (let i = 0; i < 14; i++) {
     const x = (rnd() - 0.5) * 44;
     const z = -8 - rnd() * 52;
@@ -2496,13 +3041,12 @@ const microFaunaSway = [];
     const cage = new THREE.Mesh(spongeBaseGeo, latticeMat);
     cage.scale.setScalar(1.035);
     g.add(body, cage);
-    g.position.set(x, floor(x, z) - 0.06, z);
     g.rotation.set((rnd() - 0.5) * 0.25, rnd() * 6.28, (rnd() - 0.5) * 0.25);
     g.scale.setScalar(0.55 + rnd() * 0.65);
-    scene.add(g);
+    canonBenthicGroup.add(g);
+    zoneBenthicAnchors.push({ mesh: g, x, z, yOff: -0.06, alignNormal: false });
   }
 
-  // Sea pens (Pennatulacea) — curved rachis & arched feathery pinnae
   const stalkMat = new THREE.MeshStandardMaterial({ color: 0xe6979e, emissive: 0x2f1022, roughness: 0.48 });
   const plumeMat = new THREE.MeshPhysicalMaterial({ color: 0xf7bfd0, emissive: 0x4b1d3f, emissiveIntensity: 0.48, roughness: 0.34, sheen: 0.6, sheenColor: new THREE.Color(0xffd7e5), side: THREE.DoubleSide });
   const rachisCurve = new THREE.CatmullRomCurve3([
@@ -2521,8 +3065,7 @@ const microFaunaSway = [];
     const x = (rnd() - 0.5) * 40;
     const z = -10 - rnd() * 48;
     const pen = new THREE.Group();
-    const stalk = new THREE.Mesh(rachisGeo, stalkMat);
-    pen.add(stalk);
+    pen.add(new THREE.Mesh(rachisGeo, stalkMat));
     const plumeLights = [];
     for (let k = 0; k < 8; k++) {
       const f = 0.28 + (k / 7) * 0.66;
@@ -2539,13 +3082,12 @@ const microFaunaSway = [];
     }
     const glow = glowPoints(plumeLights, 0x70eabf, 76);
     pen.add(glow);
-    pen.position.set(x, floor(x, z) - 0.05, z);
     pen.scale.setScalar(0.65 + rnd() * 0.55);
-    scene.add(pen);
+    canonBenthicGroup.add(pen);
+    zoneBenthicAnchors.push({ mesh: pen, x, z, yOff: -0.05, alignNormal: false });
     microFaunaSway.push({ mesh: pen, glow, phase: rnd() * 6.28 });
   }
 
-  // Brittle stars (Ophiuroidea)
   const brittleMat = new THREE.MeshStandardMaterial({ color: 0xd48b6a, roughness: 0.65 });
   const armGeo = new THREE.CylinderGeometry(0.018, 0.005, 0.65, 5);
   armGeo.rotateZ(Math.PI / 2);
@@ -2561,10 +3103,154 @@ const microFaunaSway = [];
       arm.rotation.y = a * (Math.PI * 2 / 5) + (rnd() - 0.5) * 0.22;
       bs.add(arm);
     }
-    bs.position.set(x, floor(x, z) + 0.03, z);
-    bs.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), floorNormal(x, z));
     bs.scale.setScalar(0.5 + rnd() * 0.6);
-    scene.add(bs);
+    canonBenthicGroup.add(bs);
+    zoneBenthicAnchors.push({ mesh: bs, x, z, yOff: 0.03, alignNormal: true });
+  }
+
+  // 3) Agujero Azul: Hydrothermal Vent Chimneys, Rising Plumes & Luminous Sponges
+  const chimneyMat = new THREE.MeshStandardMaterial({
+    color: 0x262b34,
+    normalMap: rockNormal,
+    roughness: 0.9,
+    metalness: 0.14
+  });
+  const ventGlowMat = new THREE.MeshBasicMaterial({
+    color: 0x62f2ff,
+    transparent: true,
+    opacity: 0.55,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false
+  });
+  const ventSpecs = [
+    { x: -6.5, z: -22, h: 3.4, r: 0.72 },
+    { x: 5.5, z: -26, h: 4.1, r: 0.85 },
+    { x: -9.0, z: -18, h: 2.6, r: 0.58 },
+    { x: 9.2, z: -16, h: 2.9, r: 0.64 },
+    { x: 1.8, z: -34, h: 3.8, r: 0.78 },
+    { x: -14.0, z: -30, h: 3.1, r: 0.68 }
+  ];
+  for (const vs of ventSpecs) {
+    const vent = new THREE.Group();
+    const cone = new THREE.Mesh(new THREE.CylinderGeometry(vs.r * 0.34, vs.r, vs.h, 11, 4, true), chimneyMat);
+    cone.position.y = vs.h * 0.5;
+    cone.castShadow = true;
+    cone.receiveShadow = true;
+    const throat = new THREE.Mesh(new THREE.SphereGeometry(vs.r * 0.26, 8, 6), ventGlowMat);
+    throat.position.y = vs.h * 0.94;
+    vent.add(cone, throat);
+
+    // Rising shimmering mineral plume particles
+    const pCount = 28;
+    const pArr = new Float32Array(pCount * 3);
+    for (let k = 0; k < pCount; k++) {
+      const f = k / pCount;
+      pArr[k * 3]     = (rnd() - 0.5) * 0.35 * (1 + f * 1.8);
+      pArr[k * 3 + 1] = vs.h + f * 4.5;
+      pArr[k * 3 + 2] = (rnd() - 0.5) * 0.35 * (1 + f * 1.8);
+    }
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pArr, 3));
+    const pMat = new THREE.PointsMaterial({ color: 0x72d8f0, size: 0.14, transparent: true, opacity: 0.42, blending: THREE.AdditiveBlending, depthWrite: false });
+    const plume = new THREE.Points(pGeo, pMat);
+    vent.add(plume);
+    ventPlumes.push({ plume, baseH: vs.h });
+
+    agujeroBenthicGroup.add(vent);
+    zoneBenthicAnchors.push({ mesh: vent, x: vs.x, z: vs.z, yOff: -0.15, alignNormal: false });
+  }
+  for (let i = 0; i < 12; i++) {
+    const x = (rnd() - 0.5) * 44;
+    const z = -10 - rnd() * 52;
+    const g = new THREE.Group();
+    g.add(new THREE.Mesh(spongeBaseGeo, spongeMat), new THREE.Mesh(spongeBaseGeo, latticeMat));
+    g.scale.setScalar(0.6 + rnd() * 0.65);
+    agujeroBenthicGroup.add(g);
+    zoneBenthicAnchors.push({ mesh: g, x, z, yOff: -0.06, alignNormal: false });
+  }
+}
+
+function rebuildZoneTerrain(zone) {
+  terrainZone = zone.id;
+
+  // Update seafloor geometry heights, normals and zone substrate vertex colors
+  const p = groundGeo.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    p.setY(i, floor(p.getX(i), p.getZ(i)));
+  }
+  p.needsUpdate = true;
+  groundGeo.computeVertexNormals();
+
+  const nAttr = groundGeo.attributes.normal;
+  const colAttr = groundGeo.attributes.color;
+  const cFlat = new THREE.Color(zone.seabed.flat);
+  const cRidge = new THREE.Color(zone.seabed.ridge);
+  const cWall = new THREE.Color(zone.seabed.wall);
+  const cSandLow = new THREE.Color(0xa89e7c);
+  const cSandHigh = new THREE.Color(0xc6bc96);
+  const cRestingaTop = new THREE.Color(0x4e5748);
+  const cRestingaMoss = new THREE.Color(0x5f6848);
+  const cRestingaWall = new THREE.Color(0x353c33);
+  const tmpSand = new THREE.Color();
+  const tmpRock = new THREE.Color();
+  const tmp = new THREE.Color();
+  const isValdes = zone.id === 'valdes';
+  for (let i = 0; i < p.count; i++) {
+    const ny = nAttr.getY(i);
+    const y = p.getY(i);
+    const slope = Math.max(0, Math.min(1, (0.94 - ny) * 3.5));
+    const crest = Math.max(0, Math.min(1, (y + 1.5) * 0.18));
+    if (isValdes) {
+      const vx = p.getX(i);
+      const vz = p.getZ(i);
+      const r = valdesRestinga(vx, vz);
+      const mossPatch = Math.max(0, Math.min(1, 0.5 + fbm(vx * 0.12, 0, vz * 0.12, 2)));
+      tmpSand.copy(cSandLow).lerp(cSandHigh, Math.max(0, Math.min(1, (y + 2.2) * 0.25)));
+      tmpRock.copy(cRestingaTop).lerp(cRestingaMoss, mossPatch * 0.45).lerp(cRestingaWall, slope);
+      tmp.copy(tmpSand).lerp(tmpRock, r);
+    } else {
+      tmp.copy(cFlat).lerp(cRidge, crest * 0.5).lerp(cWall, slope);
+    }
+    colAttr.setXYZ(i, tmp.r, tmp.g, tmp.b);
+  }
+  colAttr.needsUpdate = true;
+
+  // Reposition & recolor instanced rocks on updated seafloor
+  const tint = new THREE.Color();
+  for (let v = 0; v < rockMeshes.length; v++) {
+    const mesh = rockMeshes[v];
+    const layouts = rockLayouts[v];
+    for (let i = 0; i < layouts.length; i++) {
+      const L = layouts[i];
+      const ry = floor(L.rx, L.rz);
+      if (isValdes) {
+        dummy.position.set(L.rx, ry - L.s * 0.08, L.rz);
+        dummy.scale.set(L.sx * 1.38, L.sy * 0.48, L.sz * 1.38);
+      } else {
+        dummy.position.set(L.rx, ry - L.s * 0.14, L.rz);
+        dummy.scale.set(L.sx, L.sy, L.sz);
+      }
+      dummy.rotation.set(L.rotX, L.rotY, L.rotZ);
+      dummy.updateMatrix();
+      mesh.setMatrixAt(i, dummy.matrix);
+      tint.setHSL(zone.seabed.rockHue + L.hueOff, zone.seabed.rockSat + L.satOff, zone.seabed.rockLit + L.litOff);
+      mesh.setColorAt(i, tint);
+    }
+    mesh.instanceMatrix.needsUpdate = true;
+    if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  }
+
+  // Toggle zone-specific benthic groups and anchor props to current floor(x, z)
+  valdesBenthicGroup.visible = zone.id === 'valdes';
+  canonBenthicGroup.visible = zone.id === 'canon';
+  agujeroBenthicGroup.visible = zone.id === 'agujero';
+
+  const up = new THREE.Vector3(0, 1, 0);
+  for (const item of zoneBenthicAnchors) {
+    item.mesh.position.set(item.x, floor(item.x, item.z) + item.yOff, item.z);
+    if (item.alignNormal) {
+      item.mesh.quaternion.setFromUnitVectors(up, floorNormal(item.x, item.z));
+    }
   }
 }
 
@@ -4216,88 +4902,803 @@ function buildCucumber() {
   return group;
 }
 
+// Shared helpers for real 3D glTF-packed asset bundles
+const bundleGeoCache = new Map();
+const bundleTexCache = new Map();
+
+function getBundleBase(key, globalName, weightFn) {
+  if (bundleGeoCache.has(key)) return bundleGeoCache.get(key);
+  const data = typeof window !== 'undefined' && window[globalName] ? window[globalName] : null;
+  if (!data) throw new Error(globalName + ' bundle not loaded');
+
+  const pos = new Float32Array(decodeB64Bytes(data.posB64).buffer);
+  const vCount = pos.length / 3;
+  const weights = weightFn ? new Float32Array(vCount) : null;
+  const weights2 = weightFn ? new Float32Array(vCount) : null;
+  if (weightFn) {
+    for (let i = 0; i < vCount; i++) {
+      const w = weightFn(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]);
+      if (typeof w === 'number') {
+        weights[i] = w;
+      } else {
+        weights[i] = w[0];
+        weights2[i] = w[1];
+      }
+    }
+  }
+  const base = {
+    pos,
+    vCount,
+    weights,
+    weights2,
+    normAttr: new THREE.BufferAttribute(new Float32Array(decodeB64Bytes(data.normB64).buffer), 3),
+    uvAttr: new THREE.BufferAttribute(new Float32Array(decodeB64Bytes(data.uvB64).buffer), 2),
+    idxAttr: new THREE.BufferAttribute(new Uint16Array(decodeB64Bytes(data.idxB64).buffer), 1)
+  };
+  bundleGeoCache.set(key, base);
+  return base;
+}
+
+function getBundleTextures(key, globalName) {
+  if (bundleTexCache.has(key)) return bundleTexCache.get(key);
+  const data = typeof window !== 'undefined' && window[globalName] ? window[globalName] : null;
+  if (!data || typeof Image === 'undefined') return {};
+  const loader = new THREE.TextureLoader();
+  const prep = (uri, isColor) => {
+    if (!uri) return null;
+    const tex = loader.load(uri);
+    tex.flipY = false;
+    if (isColor && THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
+    return tex;
+  };
+  const tex = {
+    map: prep(data.baseColorURI, true),
+    normalMap: prep(data.normalURI, false),
+    ormMap: prep(data.ormURI, false)
+  };
+  bundleTexCache.set(key, tex);
+  return tex;
+}
+
+function createBundleMesh(base, mat) {
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(base.pos), 3));
+  geo.setAttribute('normal', base.normAttr);
+  geo.setAttribute('uv', base.uvAttr);
+  geo.setIndex(base.idxAttr);
+  geo.computeBoundingSphere();
+  if (geo.boundingSphere) geo.boundingSphere.radius *= 1.2;
+  const mesh = new THREE.Mesh(geo, mat);
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
+  return { geo, mesh };
+}
+
+// 5) Delfín / Tonina (Real 3D CC-BY-NC-SA-4.0 Model: CARI'MAM)
+function buildDolphin() {
+  const group = new THREE.Group();
+  const base = getBundleBase('dolphin', 'DOLPHIN_DATA', (x, y, z) => 0.10 + 0.90 * Math.pow(Math.max(0, (0.60 - z) / 1.98), 1.75));
+  const tex = getBundleTextures('dolphin', 'DOLPHIN_DATA');
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xd9e8ee,
+    map: tex.map || null,
+    normalMap: tex.normalMap || null,
+    normalScale: new THREE.Vector2(1.15, 1.15),
+    roughnessMap: tex.ormMap || null,
+    metalnessMap: tex.ormMap || null,
+    roughness: 0.34,
+    metalness: 0.04,
+    clearcoat: 0.72,
+    clearcoatRoughness: 0.16,
+    sheen: 0.25,
+    sheenColor: new THREE.Color(0xaeeae0),
+    emissive: 0x071b22,
+    emissiveIntensity: 0.22
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+  group.userData.hitMeshes = [mesh];
+
+  const rest = base.pos;
+  const weights = base.weights;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0, speedFactor = 1) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const phase = time * 4.1 * speedFactor;
+    const heave = Math.cos(phase) * 0.028;
+    for (let i = 0; i < vCount; i++) {
+      const w = weights[i];
+      const j = i * 3;
+      arr[j + 1] = rest[j + 1] + Math.sin(phase + rest[j + 2] * 2.35) * 0.15 * w - heave * (1.0 - w);
+    }
+    pos.needsUpdate = true;
+    mesh.rotation.x = Math.cos(phase) * 0.024;
+    mat.emissiveIntensity = 0.22 + capturePulse * 0.65;
+  };
+  return group;
+}
+
+// 6) Raya de Aguas Profundas (Real 3D CC-BY-4.0 Model: Stingray por dandi)
+function buildRay() {
+  const group = new THREE.Group();
+  const base = getBundleBase('ray', 'RAY_DATA', (x, y, z) => [
+    Math.pow(Math.max(0, (Math.abs(x) - 0.14) / 0.61), 1.35),
+    Math.pow(Math.max(0, (-0.35 - z) / 1.05), 1.4)
+  ]);
+  const tex = getBundleTextures('ray', 'RAY_DATA');
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xd8d2c8,
+    map: tex.map || null,
+    normalMap: tex.normalMap || null,
+    normalScale: new THREE.Vector2(1.2, 1.2),
+    roughnessMap: tex.ormMap || null,
+    metalnessMap: tex.ormMap || null,
+    roughness: 0.48,
+    metalness: 0.04,
+    clearcoat: 0.45,
+    clearcoatRoughness: 0.22,
+    emissive: 0x14100c,
+    emissiveIntensity: 0.2
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+  group.userData.hitMeshes = [mesh];
+
+  const rest = base.pos;
+  const wingW = base.weights;
+  const tailW = base.weights2;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0, speedFactor = 1) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const freq = 3.2 * speedFactor;
+    for (let i = 0; i < vCount; i++) {
+      const ww = wingW[i];
+      const tw = tailW[i];
+      const j = i * 3;
+      if (ww > 0.001) {
+        arr[j + 1] = rest[j + 1] + ww * Math.sin(time * freq - rest[j + 2] * 3.1) * 0.24;
+      }
+      if (tw > 0.001) {
+        arr[j] = rest[j] + tw * Math.sin(time * 2.2 * speedFactor - rest[j + 2] * 2.0) * 0.14;
+      }
+    }
+    pos.needsUpdate = true;
+    mesh.rotation.x = Math.sin(time * 1.4) * 0.035;
+    mat.emissiveIntensity = 0.2 + capturePulse * 0.65;
+  };
+  return group;
+}
+
+// 7) Cangrejo / Centolla Patagónica (Real 3D CC-BY-4.0 Model: Bohdan Lvov)
+function buildSpiderCrab() {
+  const group = new THREE.Group();
+  const base = getBundleBase('crab', 'CRAB_DATA', (x, y, z) => Math.pow(Math.max(0, (Math.abs(x) - 0.34) / 0.66), 1.25));
+  const tex = getBundleTextures('crab', 'CRAB_DATA');
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xe8d5cc,
+    map: tex.map || null,
+    normalMap: tex.normalMap || null,
+    normalScale: new THREE.Vector2(1.25, 1.25),
+    roughness: 0.48,
+    metalness: 0.04,
+    clearcoat: 0.52,
+    clearcoatRoughness: 0.24,
+    emissive: 0x200a06,
+    emissiveIntensity: 0.18
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+  group.userData.hitMeshes = [mesh];
+
+  const rest = base.pos;
+  const weights = base.weights;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const lift = capturePulse * 0.08;
+    for (let i = 0; i < vCount; i++) {
+      const w = weights[i];
+      if (w > 0.001) {
+        const j = i * 3;
+        arr[j + 1] = rest[j + 1] + w * (Math.sin(time * 2.4 + rest[j] * 4.5 + rest[j + 2] * 3.0) * 0.05 + lift);
+      }
+    }
+    pos.needsUpdate = true;
+    mesh.position.y = Math.sin(time * 1.8) * 0.015;
+    mat.emissiveIntensity = 0.18 + capturePulse * 0.65;
+  };
+  return group;
+}
+
+// 8) Pulpo de Aguas Profundas (Real 3D CC-BY-4.0 Model: Octopus por dandi)
+function buildDumbo() {
+  const group = new THREE.Group();
+  const base = getBundleBase('octopus', 'OCTOPUS_DATA', (x, y, z) => [
+    Math.pow(Math.max(0, (0.12 - y) / 1.09), 1.35),
+    Math.max(0, (y - 0.10) / 0.87)
+  ]);
+  const tex = getBundleTextures('octopus', 'OCTOPUS_DATA');
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xe6d2ec,
+    map: tex.map || null,
+    normalMap: tex.normalMap || null,
+    normalScale: new THREE.Vector2(1.2, 1.2),
+    roughnessMap: tex.ormMap || null,
+    metalnessMap: tex.ormMap || null,
+    roughness: 0.34,
+    metalness: 0.06,
+    clearcoat: 0.65,
+    clearcoatRoughness: 0.16,
+    iridescence: 0.35,
+    emissive: 0x321244,
+    emissiveIntensity: 0.35
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+
+  const bioDots = [];
+  for (let i = 0; i < 8; i++) {
+    const a = (i / 8) * Math.PI * 2;
+    bioDots.push(Math.cos(a) * 0.42, -0.45, Math.sin(a) * 0.42);
+  }
+  const armGlow = glowPoints(bioDots, 0xff9be6, 62);
+  group.add(armGlow);
+  group.userData.hitMeshes = [mesh];
+
+  const rest = base.pos;
+  const armW = base.weights;
+  const headW = base.weights2;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0, speedFactor = 1) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const pulse = Math.sin(time * 2.4 * speedFactor);
+    for (let i = 0; i < vCount; i++) {
+      const aw = armW[i];
+      const hw = headW[i];
+      const j = i * 3;
+      const rx = rest[j], ry = rest[j + 1], rz = rest[j + 2];
+      if (aw > 0.001) {
+        const ang = Math.atan2(rz, rx);
+        const sway = Math.sin(time * 2.8 * speedFactor - ry * 3.6 + ang * 2.0) * 0.08 * aw;
+        arr[j]     = rx + Math.cos(ang) * sway;
+        arr[j + 1] = ry + pulse * 0.03 * aw;
+        arr[j + 2] = rz + Math.sin(ang) * sway;
+      } else if (hw > 0.001) {
+        const expand = 1.0 + pulse * 0.045 * hw;
+        arr[j]     = rx * expand;
+        arr[j + 1] = ry * (1.0 - pulse * 0.03 * hw);
+        arr[j + 2] = rz * expand;
+      }
+    }
+    pos.needsUpdate = true;
+    mat.emissiveIntensity = 0.35 + capturePulse * 0.9;
+    armGlow.material.uniforms.pulse.value = 0.45 + (0.5 + 0.5 * pulse) * 0.35 + capturePulse * 0.45;
+  };
+  return group;
+}
+
+// 9) Cardumen de Pejerreyes (Real 3D CC-BY-4.0 Model: School Of Fish por 7PLUS)
+function buildPejerrey() {
+  const group = new THREE.Group();
+  const base = getBundleBase('pejerrey', 'PEJERREY_DATA');
+  if (!base.weights && typeof window !== 'undefined' && window.PEJERREY_DATA?.weightsB64) {
+    base.weights = new Float32Array(decodeB64Bytes(window.PEJERREY_DATA.weightsB64).buffer);
+    base.weights2 = new Float32Array(decodeB64Bytes(window.PEJERREY_DATA.phasesB64).buffer);
+  }
+  const tex = getBundleTextures('pejerrey', 'PEJERREY_DATA');
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xddeef4,
+    map: tex.map || null,
+    roughness: 0.28,
+    metalness: 0.32,
+    iridescence: 0.65,
+    iridescenceIOR: 1.38,
+    clearcoat: 0.85,
+    clearcoatRoughness: 0.14,
+    emissive: 0x0b2630,
+    emissiveIntensity: 0.25
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+  group.userData.hitMeshes = [mesh];
+
+  const rest = base.pos;
+  const tailW = base.weights;
+  const fishPhase = base.weights2;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0, speedFactor = 1) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const tSwim = time * 6.4 * speedFactor;
+    for (let i = 0; i < vCount; i++) {
+      const w = tailW[i];
+      const p = fishPhase[i];
+      const j = i * 3;
+      arr[j]     = rest[j] + Math.sin(tSwim + rest[j + 2] * 3.8 + p) * 0.055 * w;
+      arr[j + 1] = rest[j + 1] + Math.sin(time * 2.2 + p) * 0.022;
+    }
+    pos.needsUpdate = true;
+    mat.emissiveIntensity = 0.25 + capturePulse * 0.7;
+  };
+  return group;
+}
+
+// 10) Salmón de Mar (Real 3D CC-BY-4.0 Model: GoldenZtuff)
+function buildSalmon() {
+  const group = new THREE.Group();
+  const base = getBundleBase('salmon', 'SALMON_DATA', (x, y, z) => Math.pow(Math.max(0, (0.45 - z) / 1.68), 1.45));
+  const tex = getBundleTextures('salmon', 'SALMON_DATA');
+  if (!tex.eyeMap && typeof Image !== 'undefined' && typeof window !== 'undefined' && window.SALMON_DATA?.eyeColorURI) {
+    const loader = new THREE.TextureLoader();
+    const eyeTex = loader.load(window.SALMON_DATA.eyeColorURI);
+    eyeTex.flipY = false;
+    if (THREE.SRGBColorSpace) eyeTex.colorSpace = THREE.SRGBColorSpace;
+    tex.eyeMap = eyeTex;
+  }
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xe8eff2,
+    map: tex.map || null,
+    normalMap: tex.normalMap || null,
+    normalScale: new THREE.Vector2(1.15, 1.15),
+    roughness: 0.34,
+    metalness: 0.22,
+    iridescence: 0.42,
+    clearcoat: 0.78,
+    clearcoatRoughness: 0.16,
+    emissive: 0x091c26,
+    emissiveIntensity: 0.24
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+
+  const hitList = [mesh];
+  if (typeof window !== 'undefined' && window.SALMON_DATA?.eyes) {
+    let eyesBase = bundleGeoCache.get('salmon_eyes');
+    if (!eyesBase) {
+      const ed = window.SALMON_DATA.eyes;
+      eyesBase = {
+        pos: new Float32Array(decodeB64Bytes(ed.posB64).buffer),
+        normAttr: new THREE.BufferAttribute(new Float32Array(decodeB64Bytes(ed.normB64).buffer), 3),
+        uvAttr: new THREE.BufferAttribute(new Float32Array(decodeB64Bytes(ed.uvB64).buffer), 2),
+        idxAttr: new THREE.BufferAttribute(new Uint16Array(decodeB64Bytes(ed.idxB64).buffer), 1)
+      };
+      bundleGeoCache.set('salmon_eyes', eyesBase);
+    }
+    const eyeMat = new THREE.MeshPhysicalMaterial({
+      color: 0xffffff,
+      map: tex.eyeMap || null,
+      roughness: 0.14,
+      metalness: 0.1,
+      clearcoat: 1.0
+    });
+    const eyeMesh = createBundleMesh(eyesBase, eyeMat).mesh;
+    group.add(eyeMesh);
+    hitList.push(eyeMesh);
+  }
+  group.userData.hitMeshes = hitList;
+
+  const rest = base.pos;
+  const weights = base.weights;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0, speedFactor = 1) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const timeFreq = time * (3.8 + speedFactor * 1.4);
+    for (let i = 0; i < vCount; i++) {
+      const w = weights[i];
+      if (w > 0.001) {
+        const j = i * 3;
+        arr[j] = rest[j] + Math.sin(timeFreq + rest[j + 2] * 2.8) * 0.16 * w;
+      }
+    }
+    pos.needsUpdate = true;
+    mesh.rotation.y = Math.sin(timeFreq) * 0.032;
+    mat.emissiveIntensity = 0.24 + capturePulse * 0.65;
+  };
+  return group;
+}
+
+// 11) Mero Patagónico (Real 3D CC-BY-4.0 Model: Arrangemonk)
+function buildMero() {
+  const group = new THREE.Group();
+  const base = getBundleBase('mero', 'MERO_DATA', (x, y, z) => Math.pow(Math.max(0, (0.28 - z) / 1.35), 1.4));
+  const tex = getBundleTextures('mero', 'MERO_DATA');
+  const mat = new THREE.MeshPhysicalMaterial({
+    color: 0xe6dcd0,
+    map: tex.map || null,
+    roughness: 0.54,
+    metalness: 0.06,
+    clearcoat: 0.55,
+    clearcoatRoughness: 0.24,
+    sheen: 0.28,
+    sheenColor: new THREE.Color(0xd8c3a2),
+    emissive: 0x16120a,
+    emissiveIntensity: 0.22
+  });
+  const { geo, mesh } = createBundleMesh(base, mat);
+  group.add(mesh);
+  group.userData.hitMeshes = [mesh];
+
+  const rest = base.pos;
+  const weights = base.weights;
+  const vCount = base.vCount;
+  group.userData.animate = (time, dt, capturePulse = 0, speedFactor = 1) => {
+    const pos = geo.attributes.position;
+    const arr = pos.array;
+    const timeFreq = time * (2.9 + speedFactor * 1.1);
+    for (let i = 0; i < vCount; i++) {
+      const w = weights[i];
+      if (w > 0.001) {
+        const j = i * 3;
+        arr[j] = rest[j] + Math.sin(timeFreq + rest[j + 2] * 2.7) * 0.14 * w;
+      }
+    }
+    pos.needsUpdate = true;
+    mesh.rotation.y = Math.sin(timeFreq) * 0.028;
+    mesh.position.y = Math.sin(time * 1.4) * 0.035;
+    mat.emissiveIntensity = 0.22 + capturePulse * 0.65;
+  };
+  return group;
+}
+
 // ---------------------------------------------------------------------------
-// 8. SPECIES METADATA, FAUNA PLACEMENT & SPECIMEN BUILDERS
+// 8. SPECIES METADATA, ZONES DATA, FAUNA PLACEMENT & SPECIMEN BUILDERS
 // ---------------------------------------------------------------------------
 const SPECIES_DATA = {
   whale: {
     name: 'Ballena Franca Austral',
+    shortName: 'Ballena',
     latin: 'Eubalaena australis (CC-BY-NC)',
     phylum: 'Chordata · Cetacea',
     size: '13 – 16 m',
     desc: 'Cetáceo barbado de aguas superficiales y templadas, reconocible por las callosidades cefálicas, el lomo sin aleta dorsal y sus amplias aletas pectorales. Modelo 3D: DigitalLife3D (CC-BY-NC-4.0).',
     builder: buildWhale,
     previewScale: 0.165,
-    previewOffsetY: 0.05
+    previewOffsetY: 0.05,
+    iconViewBox: '0 0 70 46',
+    iconSvg: '<path d="M5 26c1-7 9-11 19-9 11 2 17 7 30 2l3-5c4-2 8-2 11-1-2 3-5 5-8 7 1 2 3 4 5 5-4 1-7 1-11-2-11 9-38 13-47 6ZM26 28c0 3-2 6-5 8 5 0 10-3 13-8M14 23h.2"/>'
+  },
+  dolphin: {
+    name: 'Delfín Patagónico',
+    shortName: 'Delfín',
+    latin: 'Tursiops · Delfínido (CC-BY-NC-SA)',
+    phylum: 'Chordata · Cetacea',
+    size: '2,2 – 3,2 m',
+    desc: 'Cetáceo costero ágil que recorre las bahías y golfos de la plataforma patagónica. Modelo 3D real: CARI\'MAM (CC-BY-NC-SA-4.0).',
+    builder: buildDolphin,
+    previewScale: 0.78,
+    previewOffsetY: 0.04,
+    iconViewBox: '0 0 56 46',
+    iconSvg: '<path d="M6 26c6-7 16-10 26-7l3-7c4 1 6 4 5 8 5 2 9 4 11 6-4 2-8 2-12 1l-5 7-2-6c-9 3-18 2-26-2Zm34 0h.2"/><path d="M18 19c4 3 4 7 0 9"/>'
   },
   jelly: {
     name: 'Medusa Abisal',
+    shortName: 'Medusa',
     latin: 'Leptomedusae · Aequorea (CC-BY)',
     phylum: 'Cnidaria · Hydrozoa',
     size: '14 – 22 cm',
     desc: 'Medusa de aguas abiertas con campana cristalina translúcida, canales radiales luminosos y delicados tentáculos marginales suspendidos en la columna de agua. Modelo 3D: n- (CC-BY-4.0).',
     builder: buildJellyfish,
     previewScale: 0.52,
-    previewOffsetY: 0.68
+    previewOffsetY: 0.68,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M7 23C7 12 15 6 24 6s17 6 17 17c-6 5-27 5-34 0ZM12 24c0 5 5 6 4 12l-1 4m7-14c-3 6 4 7 4 14m7-14c2 3-5 9-2 15M15 19c2-4 5-7 9-8"/>'
   },
   squid: {
     name: 'Calamar Bioluminiscente',
+    shortName: 'Calamar',
     latin: 'Histioteuthis bonnellii',
     phylum: 'Mollusca · Cephalopoda',
     size: '35 – 60 cm',
     desc: 'Cefalópodo pelágico equipado con fotóforos ventrales turquesa y un manto translúcido. Se impulsa a chorro y suele alejarse si te acercás demasiado rápido.',
     builder: buildSquid,
     previewScale: 0.76,
-    previewOffsetY: 0.05
+    previewOffsetY: 0.05,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M24 5c6 6 10 13 8 21-4 3-12 3-16 0-2-8 2-15 8-21Zm-4 5-9 11 5 2m12-13 9 11-5 2M18 28c-3 4-5 7-2 12m6-11c-2 5 1 7-1 13m5-13c3 5-1 7 2 12m3-13c5 3 5 7 4 11"/>'
+  },
+  pejerrey: {
+    name: 'Cardumen de Pejerreyes',
+    shortName: 'Pejerreyes',
+    latin: 'Odontesthes smitti (CC-BY)',
+    phylum: 'Chordata · Atherinopsidae',
+    size: '20 – 35 cm (cardumen)',
+    desc: 'Compacto cardumen plateado de pejerreyes costeros que patrullan las aguas someras y luminosas de la plataforma patagónica. Modelo 3D real: 7PLUS (CC-BY-4.0).',
+    builder: buildPejerrey,
+    previewScale: 0.56,
+    previewOffsetY: 0.0,
+    iconViewBox: '0 0 56 46',
+    iconSvg: '<path d="M4 17c5-4 11-4 17 0l4-3v6l-4-3c-6 4-12 4-17 0Zm15 11c5-4 12-4 18 0l4-3v6l-4-3c-6 4-13 4-18 0Zm9-16c4-3 10-3 15 0l4-3v6l-4-3c-5 3-11 3-15 0Z"/>'
+  },
+  salmon: {
+    name: 'Salmón de Mar',
+    shortName: 'Salmón',
+    latin: 'Pseudopercis semifasciata (CC-BY)',
+    phylum: 'Chordata · Pinguipedidae',
+    size: '60 – 110 cm',
+    desc: 'Gran pez predador de aguas templado-frías que frecuenta fondos rocosos, restingas y bosques de kelp en Península Valdés. Modelo 3D real: GoldenZtuff (CC-BY-4.0).',
+    builder: buildSalmon,
+    previewScale: 0.86,
+    previewOffsetY: 0.02,
+    iconViewBox: '0 0 54 46',
+    iconSvg: '<path d="M5 23c8-9 22-10 34-2l8-6v16l-8-6c-12 8-26 7-34-2Zm14-7 6-5 6 5m-8 8c2 2 2 4 0 6m-10-7h.2"/>'
+  },
+  mero: {
+    name: 'Mero Patagónico',
+    shortName: 'Mero',
+    latin: 'Acanthistius patachonicus (CC-BY)',
+    phylum: 'Chordata · Serranidae',
+    size: '40 – 65 cm',
+    desc: 'Pez demersal robusto de cuerpo moteado que merodea entre grietas rocosas y bases de cachiyuyo sobre la plataforma costera. Modelo 3D real: Arrangemonk (CC-BY-4.0).',
+    builder: buildMero,
+    previewScale: 0.92,
+    previewOffsetY: 0.0,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M6 23c6-10 19-12 30-4l7-5v18l-7-5c-11 8-24 6-30-4Zm10-7c4-4 10-4 15 0m-16 8c3 2 3 5 0 7m-4-8h.2"/>'
   },
   fish: {
     name: 'Pez de Aguas Profundas',
+    shortName: 'Pez',
     latin: 'Lates batipelágico (CC0)',
     phylum: 'Chordata · Actinopterygii',
     size: '45 – 75 cm',
-    desc: 'Pez pelágico adaptado a la penumbra oceánica con fotóforos ventrales y nado ágil. Modelo 3D real: Microsoft / Khronos Group (CC0 Public Domain).',
+    desc: 'Pez pelágico adaptado a la penumbra oceánica con fotóforos ventrales y nado ágil sobre el talud continental. Modelo 3D real: Microsoft / Khronos Group (CC0 Public Domain).',
     builder: buildFish,
     previewScale: 0.85,
-    previewOffsetY: 0.0
+    previewOffsetY: 0.0,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M5 23c7-10 20-12 31-3l8-6v18l-8-6c-11 9-24 7-31-3Zm13-8 5-5 7 6m-10 6c2 2 2 5 0 7m-7-7h.2"/>'
+  },
+  ray: {
+    name: 'Raya de Aguas Profundas',
+    shortName: 'Raya',
+    latin: 'Bathyraja · Myliobatoidei (CC-BY)',
+    phylum: 'Chordata · Chondrichthyes',
+    size: '80 – 110 cm',
+    desc: 'Raya demersal del talud continental argentino con amplio disco pectoral y aleteo suave sobre cañones submarinos. Modelo 3D real: dandi (CC-BY-4.0).',
+    builder: buildRay,
+    previewScale: 0.82,
+    previewOffsetY: 0.04,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M24 7c5 6 14 10 19 15-5 5-13 8-19 12-6-4-14-7-19-12 5-5 14-9 19-15Zm0 27v8m-4-20h.2m7.8 0h.2"/>'
+  },
+  dumbo: {
+    name: 'Pulpo de Profundidad',
+    shortName: 'Pulpo',
+    latin: 'Octopoda abisal (CC-BY)',
+    phylum: 'Mollusca · Cephalopoda',
+    size: '30 – 55 cm',
+    desc: 'Octópodo de grandes profundidades con corona de ocho tentáculos flexibles y suave luminiscencia abisal. Modelo 3D real: dandi (CC-BY-4.0).',
+    builder: buildDumbo,
+    previewScale: 0.94,
+    previewOffsetY: 0.02,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M15 20c0-7 4-12 9-12s9 5 9 12c0 5 3 10 5 14-4-2-7-1-9 2-3-2-7-2-10 0-2-3-5-4-9-2 2-4 5-9 5-14Z"/><path d="M15 16c-5-3-9-1-9 2s4 4 8 2m19-4c5-3 9-1 9 2s-4 4-8 2M20 21h.2m7.8 0h.2"/>'
   },
   coral: {
     name: 'Coral Blando',
+    shortName: 'Coral',
     latin: 'Alcyonacea (CC-BY)',
     phylum: 'Cnidaria · Octocorallia',
     size: '22 – 34 cm',
     desc: 'Colonia de coral blando bentónico ramificado con tejidos porosos calcificados y delicadas frondas de pólipos filtradores sobre el lecho marino. Modelo 3D: Sharon Kunne (CC-BY-4.0).',
     builder: buildCoral,
     previewScale: 0.84,
-    previewOffsetY: -0.95
+    previewOffsetY: -0.95,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M24 40V12m0 19c-4-5-10-5-13-10l-1-8m14 12c6-5 11-7 13-15m-4 8 7 1m-25 6-8-1m17-7-6-6V6m6 9 5-6V5M14 40h20"/>'
   },
   star: {
     name: 'Estrella de Mar Robusta',
+    shortName: 'Estrella',
     latin: 'Asteroidea (CC-BY)',
     phylum: 'Echinodermata · Asteroidea',
     size: '24 – 32 cm',
     desc: 'Asteroideo bentónico de cinco brazos con placas calcáreas y tubérculos dorsales que se desplaza lentamente sobre fondos sedimentarios. Modelo 3D: kodai100 (CC-BY-4.0).',
     builder: buildStarfish,
     previewScale: 0.72,
-    previewOffsetY: -0.25
+    previewOffsetY: -0.25,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M24 4c2 0 4 11 6 13 2 1 13-1 14 1s-8 8-9 10c0 3 5 12 3 14s-11-6-14-6-12 8-14 6 3-11 3-14C12 26 3 20 4 18s12 0 14-1c2-2 4-13 6-13Zm0 16v7m-3-3h6"/>'
+  },
+  spidercrab: {
+    name: 'Cangrejo Patagónico',
+    shortName: 'Cangrejo',
+    latin: 'Brachyura · Decapoda (CC-BY)',
+    phylum: 'Arthropoda · Decapoda',
+    size: '30 – 50 cm',
+    desc: 'Crustáceo bentónico de fondos costeros y talud continental con pinzas robustas y patas articuladas. Modelo 3D real: Bohdan Lvov (CC-BY-4.0).',
+    builder: buildSpiderCrab,
+    previewScale: 0.88,
+    previewOffsetY: -0.78,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<ellipse cx="24" cy="24" rx="8" ry="9"/><path d="M18 16c-2-5-1-9 2-10m10 10c2-5 1-9-2-10M16 21c-6-2-10 1-12 7m12-2c-7 2-10 6-11 12m12 0c-5 3-7 7-7 11M32 21c6-2 10 1 12 7m-12-2c7 2 10 6 11 12m-12 0c5 3 7 7 7 11"/>'
   },
   cucumber: {
     name: 'Pepino de Mar Abisal',
+    shortName: 'Holoturia',
     latin: 'Benthodytes lingua',
     phylum: 'Echinodermata · Holothuroidea',
     size: '28 – 38 cm',
     desc: 'Holoturia bentónica con velo lateral ondulante y tentáculos orales peltados que recorre lentamente el sedimento del fondo marino.',
     builder: buildCucumber,
     previewScale: 0.75,
-    previewOffsetY: -0.35
+    previewOffsetY: -0.35,
+    iconViewBox: '0 0 48 46',
+    iconSvg: '<path d="M5 28c0-5 8-9 14-10 8-2 18-4 23 2 4 5-1 10-8 12l-10 2c-10 2-19 0-19-6Zm5 4-1 5m7-2v4m7-4 1 4m7-6 2 4m4-6 3 4M16 24h.2m7-2h.2m9-2h.2m3 6h.2"/>'
   }
 };
 
 const ZONE_BANDS = {
-  whale: { minY: 162, maxY: 179 },
-  jelly: { minY: 108, maxY: 156 },
-  squid: { minY: 62,  maxY: 106 },
-  fish:  { minY: 22,  maxY: 60 }
+  whale:    { minY: 162, maxY: 179 },
+  dolphin:  { minY: 138, maxY: 174 },
+  pejerrey: { minY: 92,  maxY: 170 },
+  jelly:    { minY: 105, maxY: 158 },
+  squid:    { minY: 62,  maxY: 108 },
+  salmon:   { minY: 32,  maxY: 112 },
+  fish:     { minY: 28,  maxY: 66 },
+  mero:     { minY: 14,  maxY: 64 },
+  dumbo:    { minY: 22,  maxY: 66 },
+  ray:      { minY: 14,  maxY: 46 }
 };
+
+const ZONES_DATA = {
+  valdes: {
+    id: 'valdes',
+    name: 'Península Valdés',
+    region: 'Plataforma Costera · Chubut (42°S 63°O)',
+    depthRange: '0 – 140 m',
+    maxDepth: 140,
+    tempRange: [10.6, 14.2],
+    desc: 'Aguas costeras someras, templadas y luminosas sobre restingas rocosas escalonadas y canaletas de arena con kelp, pejerreyes, salmones, meros, ballenas y delfines.',
+    species: ['whale', 'dolphin', 'pejerrey', 'salmon', 'mero', 'star', 'spidercrab'],
+    water: { surf: 0x0f493c, upper: 0x093229, meso: 0x031517 },
+    surface: {
+      sunDir: [0.30, 0.44, -0.85],
+      zenith: 0x1d4e75,
+      midSky: 0x46799c,
+      horizon: 0xbcd4dc,
+      sunCol: 0xfff5e0,
+      waveAmp: 0.72,
+      bodyDeep: 0x031819,
+      bodyShallow: 0x0a332e,
+      shaftCol: 0x72f0d4
+    },
+    seabed: {
+      flat: 0x9e9577,
+      ridge: 0xbab08e,
+      wall: 0x5c6656,
+      rockHue: 0.14,
+      rockSat: 0.16,
+      rockLit: 0.44
+    },
+    startDepth: 8,
+    seed: 321,
+    statusHint: 'Explorá las aguas costeras de Valdés entre cardúmenes de peces y bosques de cachiyuyo'
+  },
+  canon: {
+    id: 'canon',
+    name: 'Cañón de Mar del Plata',
+    region: 'Talud Continental · Buenos Aires (38°S 54°O)',
+    depthRange: '120 – 2400 m',
+    maxDepth: 2400,
+    tempRange: [3.2, 11.4],
+    desc: 'Atardecer dorado sobre una profunda escarpa submarina donde confluyen corrientes oceánicas, con paredes de cañón, plumas de mar y corales fríos.',
+    species: ['squid', 'fish', 'ray', 'coral', 'spidercrab'],
+    water: { surf: 0x0b3a44, upper: 0x06232e, meso: 0x02111a },
+    surface: {
+      sunDir: [-0.45, 0.13, -0.88],
+      zenith: 0x18253d,
+      midSky: 0x5c4d68,
+      horizon: 0xd89c7a,
+      sunCol: 0xffc882,
+      waveAmp: 1.18,
+      bodyDeep: 0x02121a,
+      bodyShallow: 0x072633,
+      shaftCol: 0xe8c27e
+    },
+    seabed: {
+      flat: 0x7c7d75,
+      ridge: 0x948f80,
+      wall: 0x3b4548,
+      rockHue: 0.24,
+      rockSat: 0.08,
+      rockLit: 0.40
+    },
+    startDepth: 35,
+    seed: 654,
+    statusHint: 'Descendé por las paredes del cañón submarino hacia los jardines de coral'
+  },
+  agujero: {
+    id: 'agujero',
+    name: 'Agujero Azul',
+    region: 'Talud Profundo y Abismo · Golfo San Jorge (45°S 59°O)',
+    depthRange: '600 – 3600 m',
+    maxDepth: 3600,
+    tempRange: [1.8, 7.8],
+    desc: 'Crepúsculo subantártico con mar bravo y una cuenca abisal oscura salpicada por fumarolas hidrotermales bioluminiscentes.',
+    species: ['jelly', 'squid', 'dumbo', 'coral', 'cucumber'],
+    water: { surf: 0x072936, upper: 0x041822, meso: 0x010a12 },
+    surface: {
+      sunDir: [0.14, 0.08, -0.98],
+      zenith: 0x0b131e,
+      midSky: 0x253546,
+      horizon: 0x5a6e7c,
+      sunCol: 0xc8e0f8,
+      waveAmp: 1.48,
+      bodyDeep: 0x010912,
+      bodyShallow: 0x041a26,
+      shaftCol: 0x58a8d8
+    },
+    seabed: {
+      flat: 0x4c545e,
+      ridge: 0x64707d,
+      wall: 0x232932,
+      rockHue: 0.58,
+      rockSat: 0.10,
+      rockLit: 0.28
+    },
+    startDepth: 55,
+    seed: 987,
+    statusHint: 'Sumergite en el mar austral del Agujero Azul hacia las fumarolas del abismo'
+  }
+};
+const ZONE_ORDER = ['valdes', 'canon', 'agujero'];
+let currentZoneId = 'valdes';
+
+function applyZoneEnvironment(zoneId) {
+  const zone = ZONES_DATA[zoneId] || ZONES_DATA.valdes;
+  const surf = zone.surface;
+
+  zoneWaveAmp = surf.waveAmp;
+  SUN_DIR.set(surf.sunDir[0], surf.sunDir[1], surf.sunDir[2]).normalize();
+  skyMat.uniforms.uWaveAmp.value = surf.waveAmp;
+  skyMat.uniforms.uZenithCol.value.setHex(surf.zenith);
+  skyMat.uniforms.uMidSkyCol.value.setHex(surf.midSky);
+  skyMat.uniforms.uHorizonCol.value.setHex(surf.horizon);
+  skyMat.uniforms.uSunCol.value.setHex(surf.sunCol);
+
+  oceanMat.uniforms.uWaveAmp.value = surf.waveAmp;
+  oceanMat.uniforms.uZenithCol.value.setHex(surf.zenith);
+  oceanMat.uniforms.uHorizonCol.value.setHex(surf.horizon);
+  oceanMat.uniforms.uSunCol.value.setHex(surf.sunCol);
+  oceanMat.uniforms.uWaterBodyDeep.value.setHex(surf.bodyDeep);
+  oceanMat.uniforms.uWaterBodyShallow.value.setHex(surf.bodyShallow);
+
+  waterlineMat.uniforms.uWaveAmp.value = surf.waveAmp;
+  sunShaftMat.uniforms.uShaftCol.value.setHex(surf.shaftCol);
+
+  waterColors.surf.setHex(zone.water.surf);
+  waterColors.upper.setHex(zone.water.upper);
+  waterColors.meso.setHex(zone.water.meso);
+  waterColors.skyMist.setHex(surf.horizon);
+  waterColors.sunAir.setHex(surf.sunCol);
+
+  rebuildZoneTerrain(zone);
+}
+
+function getActiveZone() {
+  return ZONES_DATA[currentZoneId] || ZONES_DATA.valdes;
+}
+function getActiveSpeciesTotal() {
+  return getActiveZone().species.length;
+}
+function getZoneMaxDepth() {
+  return getActiveZone().maxDepth || 3600;
+}
+function getZoneDepthScale() {
+  return getZoneMaxDepth() / 184;
+}
+function getZoneTemperature(depth) {
+  const zone = getActiveZone();
+  const [tMin, tMax] = zone.tempRange || [2.1, 3.7];
+  const f = Math.max(0, Math.min(1, 1 - Math.max(0, depth) / (zone.maxDepth || 3600)));
+  return (tMin + f * (tMax - tMin)).toFixed(1);
+}
 
 const fauna = [];
 const upAxis = new THREE.Vector3(0, 1, 0);
@@ -4305,9 +5706,10 @@ function addAnimal(kind, x, y, z, scale = 1, alignFloor = false, variant = 0) {
   const meta = SPECIES_DATA[kind];
   const group = kind === 'jelly' ? meta.builder(variant) : meta.builder();
   const band = ZONE_BANDS[kind];
+  const minFloorClear = kind === 'mero' ? 5 : kind === 'ray' ? 6 : (kind === 'salmon' || kind === 'pejerrey') ? 8 : 12;
   const finalY = alignFloor
     ? y
-    : Math.max(band.minY, Math.max(floor(x, z) + 12, Math.min(band.maxY, y)));
+    : Math.max(band.minY, Math.max(floor(x, z) + minFloorClear, Math.min(band.maxY, y)));
   const swimAngle = kind === 'whale' && variant === 1 ? 1.15 : rnd() * Math.PI * 2;
   group.position.set(x, finalY, z);
   group.scale.setScalar(scale);
@@ -4319,6 +5721,7 @@ function addAnimal(kind, x, y, z, scale = 1, alignFloor = false, variant = 0) {
     group.rotation.y = swimAngle;
   }
   scene.add(group);
+  const speedMap = { whale: 1.15, dolphin: 2.25, pejerrey: 2.05, salmon: 1.85, mero: 1.15, fish: 1.95, squid: 1.6, ray: 1.35, dumbo: 0.75 };
   fauna.push({
     kind,
     name: meta.name,
@@ -4329,10 +5732,12 @@ function addAnimal(kind, x, y, z, scale = 1, alignFloor = false, variant = 0) {
     baseZ: z,
     minY: band ? band.minY : -999,
     maxY: band ? band.maxY : 999,
+    minFloorClear,
     yOffset: alignFloor ? (y - floor(x, z)) : 0,
     alignFloor,
     swimAngle,
-    baseSpeed: kind === 'whale' ? 1.15 : (kind === 'fish' ? 1.95 : (kind === 'squid' ? 1.6 : 0)),
+    phase: rnd() * Math.PI * 2,
+    baseSpeed: speedMap[kind] || 0,
     evadeTimer: 0,
     scale,
     found: false,
@@ -4341,54 +5746,111 @@ function addAnimal(kind, x, y, z, scale = 1, alignFloor = false, variant = 0) {
   });
 }
 
-// Balanced 26-organism ecosystem across the expanded 185-unit water column
-// 0) Near-surface turbid greenish zone (2 Southern Right Whales)
-addAnimal('whale', -7.5, 174.0, -14.5, 0.95, false, 1);
-addAnimal('whale', 24.0, 166.5, -28.0, 0.88, false, 0);
-// 1) Pelagic upper-mid water column (6 Medusas)
-addAnimal('jelly', 2.5, 138, -10, 1.0, false, 0);
-for (let i = 0; i < 5; i++) {
-  const x = (rnd() - 0.5) * 56;
-  const z = 8 - rnd() * 46;
-  const y = 110 + rnd() * 45;
-  addAnimal('jelly', x, y, z, 0.55 + rnd() * 0.45, false, (i + 1) % 3);
-}
+function populateZoneFauna(zoneId) {
+  for (const a of fauna) {
+    scene.remove(a.group);
+  }
+  fauna.length = 0;
 
-// 2) Pelagic mid-water column (5 Calamares)
-addAnimal('squid', -3.5, 86, -14, 1.0, false);
-for (let i = 0; i < 4; i++) {
-  const x = (rnd() - 0.5) * 60;
-  const z = 6 - rnd() * 48;
-  const y = 64 + rnd() * 40;
-  addAnimal('squid', x, y, z, 0.85 + rnd() * 0.3, false);
-}
+  const zone = ZONES_DATA[zoneId] || ZONES_DATA.valdes;
+  applyZoneEnvironment(zone.id);
+  seed = zone.seed;
 
-// 3) Pelagic deep-mid water column (5 Peces - CC0 3D model)
-addAnimal('fish', 3.0, 42, -16, 1.0, false);
-for (let i = 0; i < 4; i++) {
-  const x = (rnd() - 0.5) * 64;
-  const z = 4 - rnd() * 50;
-  const y = 24 + rnd() * 34;
-  addAnimal('fish', x, y, z, 0.85 + rnd() * 0.3, false);
-}
+  const specs = {
+    whale: () => {
+      addAnimal('whale', -7.5, 174.0, -14.5, 0.95, false, 1);
+      addAnimal('whale', 24.0, 166.5, -28.0, 0.88, false, 0);
+    },
+    dolphin: () => {
+      addAnimal('dolphin', 6.0, 158.0, -13.0, 1.0, false);
+      for (let i = 0; i < 3; i++) {
+        addAnimal('dolphin', (rnd() - 0.5) * 52, 140 + rnd() * 32, 6 - rnd() * 44, 0.9 + rnd() * 0.25, false);
+      }
+    },
+    pejerrey: () => {
+      addAnimal('pejerrey', -4.5, 148, -13, 1.05, false);
+      for (let i = 0; i < 5; i++) {
+        addAnimal('pejerrey', (rnd() - 0.5) * 56, 96 + rnd() * 70, 6 - rnd() * 46, 0.88 + rnd() * 0.3, false);
+      }
+    },
+    salmon: () => {
+      addAnimal('salmon', 4.5, 82, -15, 1.0, false);
+      for (let i = 0; i < 4; i++) {
+        addAnimal('salmon', (rnd() - 0.5) * 54, 36 + rnd() * 72, 6 - rnd() * 46, 0.85 + rnd() * 0.3, false);
+      }
+    },
+    mero: () => {
+      addAnimal('mero', -3.2, 28, -16, 1.05, false);
+      for (let i = 0; i < 5; i++) {
+        addAnimal('mero', (rnd() - 0.5) * 56, 15 + rnd() * 41, 8 - rnd() * 52, 0.85 + rnd() * 0.32, false);
+      }
+    },
+    jelly: () => {
+      addAnimal('jelly', 2.5, 138, -10, 1.0, false, 0);
+      for (let i = 0; i < 4; i++) {
+        addAnimal('jelly', (rnd() - 0.5) * 56, 110 + rnd() * 45, 8 - rnd() * 46, 0.55 + rnd() * 0.45, false, (i + 1) % 3);
+      }
+    },
+    squid: () => {
+      addAnimal('squid', -3.5, 86, -14, 1.0, false);
+      for (let i = 0; i < 4; i++) {
+        addAnimal('squid', (rnd() - 0.5) * 60, 64 + rnd() * 40, 6 - rnd() * 48, 0.85 + rnd() * 0.3, false);
+      }
+    },
+    fish: () => {
+      addAnimal('fish', 3.0, 44, -16, 1.0, false);
+      for (let i = 0; i < 4; i++) {
+        addAnimal('fish', (rnd() - 0.5) * 64, 30 + rnd() * 34, 4 - rnd() * 50, 0.85 + rnd() * 0.3, false);
+      }
+    },
+    dumbo: () => {
+      addAnimal('dumbo', -4.0, 40, -15, 1.05, false);
+      for (let i = 0; i < 3; i++) {
+        addAnimal('dumbo', (rnd() - 0.5) * 54, 24 + rnd() * 38, 4 - rnd() * 46, 0.88 + rnd() * 0.28, false);
+      }
+    },
+    ray: () => {
+      addAnimal('ray', 4.0, 26, -17, 1.05, false);
+      for (let i = 0; i < 3; i++) {
+        addAnimal('ray', (rnd() - 0.5) * 58, 16 + rnd() * 26, 4 - rnd() * 46, 0.85 + rnd() * 0.3, false);
+      }
+    },
+    coral: () => {
+      addAnimal('coral', -4.5, floor(-4.5, -18) - 0.08, -18, 1.05, true);
+      for (let i = 0; i < 2; i++) {
+        const x = (rnd() - 0.5) * 58, z = 10 - rnd() * 62;
+        addAnimal('coral', x, floor(x, z) - 0.08, z, 0.9 + rnd() * 0.28, true);
+      }
+    },
+    star: () => {
+      addAnimal('star', 4.5, floor(4.5, -24) + 0.04, -24, 1.0, true);
+      for (let i = 0; i < 2; i++) {
+        const x = (rnd() - 0.5) * 58, z = 10 - rnd() * 62;
+        addAnimal('star', x, floor(x, z) + 0.04, z, 0.9 + rnd() * 0.28, true);
+      }
+    },
+    spidercrab: () => {
+      addAnimal('spidercrab', -2.5, floor(-2.5, -21) + 0.02, -21, 1.05, true);
+      for (let i = 0; i < 2; i++) {
+        const x = (rnd() - 0.5) * 56, z = 10 - rnd() * 60;
+        addAnimal('spidercrab', x, floor(x, z) + 0.02, z, 0.88 + rnd() * 0.28, true);
+      }
+    },
+    cucumber: () => {
+      addAnimal('cucumber', -1.5, floor(-1.5, -31) + 0.02, -31, 1.0, true);
+      for (let i = 0; i < 2; i++) {
+        const x = (rnd() - 0.5) * 58, z = 10 - rnd() * 62;
+        addAnimal('cucumber', x, floor(x, z) + 0.02, z, 0.9 + rnd() * 0.28, true);
+      }
+    }
+  };
 
-// 4) Benthic seafloor fauna (9 organisms strictly on seabed: 3 Corals, 3 Stars, 3 Cucumbers)
-addAnimal('coral', -4.5, floor(-4.5, -18) - 0.08, -18, 1.05, true);
-addAnimal('star', 4.5, floor(4.5, -24) + 0.04, -24, 1.0, true);
-addAnimal('cucumber', -1.5, floor(-1.5, -31) + 0.02, -31, 1.0, true);
-
-const benthicExtras = [
-  { kind: 'coral', yOff: -0.08 },
-  { kind: 'star', yOff: 0.04 },
-  { kind: 'cucumber', yOff: 0.02 }
-];
-for (const b of benthicExtras) {
-  for (let i = 0; i < 2; i++) {
-    const x = (rnd() - 0.5) * 58;
-    const z = 10 - rnd() * 62;
-    addAnimal(b.kind, x, floor(x, z) + b.yOff, z, 0.9 + rnd() * 0.28, true);
+  for (const kind of zone.species) {
+    if (specs[kind]) specs[kind]();
   }
 }
+
+populateZoneFauna(currentZoneId);
 
 // ---------------------------------------------------------------------------
 // 9. SPECIMEN ANALYZER CANVAS
@@ -4512,7 +5974,7 @@ function openSpecimenInspector(kind, capturedDepth) {
   $('#spec-depth').textContent = d + ' m';
   $('#spec-size').textContent = meta.size;
   $('#spec-phylum').textContent = meta.phylum;
-  $('#spec-temp').textContent = (2.1 + Math.max(0, 1 - d / 3000) * 1.4).toFixed(1) + ' °C';
+  $('#spec-temp').textContent = getZoneTemperature(d) + ' °C';
   $('#spec-notes').textContent = meta.desc;
 
   document.querySelectorAll('.spec-slot').forEach(btn => {
@@ -4556,16 +6018,51 @@ specCanvas.addEventListener('pointermove', e => {
 specCanvas.addEventListener('pointerup', () => { specDragging = false; });
 specCanvas.addEventListener('pointercancel', () => { specDragging = false; });
 
-document.querySelectorAll('.spec-slot').forEach(btn => {
-  btn.onclick = () => {
-    const k = btn.dataset.kind;
-    if (recordedKinds.has(k)) {
-      const match = fauna.find(a => a.kind === k && a.found) || fauna.find(a => a.kind === k);
-      openSpecimenInspector(k, match ? match.capturedDepth : null);
-      audio.playTargetLock();
-    }
-  };
-});
+const GLOBAL_DISCOVERED_KEY = 'mar-argentino-discovered-v1';
+const globalDiscovered = new Set();
+try {
+  const saved = JSON.parse(localStorage.getItem(GLOBAL_DISCOVERED_KEY) || '[]');
+  if (Array.isArray(saved)) saved.forEach(k => { if (SPECIES_DATA[k]) globalDiscovered.add(k); });
+} catch (_) {}
+
+function persistGlobalDiscovered() {
+  try { localStorage.setItem(GLOBAL_DISCOVERED_KEY, JSON.stringify([...globalDiscovered])); } catch (_) {}
+}
+
+function renderZoneCatalog(zoneId) {
+  const zone = ZONES_DATA[zoneId] || ZONES_DATA.valdes;
+  const dock = $('#collection-dock');
+  if (!dock) return;
+  dock.querySelectorAll('.spec-slot').forEach(el => el.remove());
+
+  for (const kind of zone.species) {
+    const meta = SPECIES_DATA[kind];
+    if (!meta) continue;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'spec-slot';
+    if (recordedKinds.has(kind)) btn.classList.add('unlocked');
+    if (specOpen && currentSpecKind === kind) btn.classList.add('active-inspect');
+    btn.dataset.kind = kind;
+    btn.innerHTML = `<span class="slot-dot"></span><svg class="species-icon" viewBox="${meta.iconViewBox}" aria-hidden="true">${meta.iconSvg}</svg><span>${meta.shortName}</span>`;
+    btn.onclick = () => {
+      if (recordedKinds.has(kind)) {
+        const match = fauna.find(a => a.kind === kind && a.found) || fauna.find(a => a.kind === kind);
+        openSpecimenInspector(kind, match ? match.capturedDepth : null);
+        audio.playTargetLock();
+      }
+    };
+    dock.appendChild(btn);
+  }
+
+  const total = zone.species.length;
+  const progressBar = $('#journal-progress');
+  if (progressBar) {
+    progressBar.max = total;
+    progressBar.value = state.found;
+  }
+  setText($('#journal-title'), 'Catálogo · ' + zone.name);
+}
 
 // ---------------------------------------------------------------------------
 // 10. GAME STATE, TELEMETRY, RETICLE & CAPTURE LOGIC
@@ -4573,7 +6070,7 @@ document.querySelectorAll('.spec-slot').forEach(btn => {
 const recorded = new Set();
 const recordedKinds = new Set();
 const state = {
-  depth: 22,
+  depth: 8,
   heading: 0,
   light: true,
   found: 0,
@@ -4592,7 +6089,7 @@ let active = null;
 let prevActive = null;
 let statusUntil = 0;
 
-const TOTAL_SPECIES = Object.keys(SPECIES_DATA).length;
+const TOTAL_GLOBAL_SPECIES = Object.keys(SPECIES_DATA).length;
 const DIVE_SECONDS = 120;
 let remainingSeconds = DIVE_SECONDS;
 let gameEnded = false;
@@ -4613,11 +6110,15 @@ function endDive(won) {
   state.playing = false;
   keys.clear();
   if (specOpen) closeSpecimenInspector();
-  trackEvent('dive_end', { won, found: state.found, mode: gameMode });
+  const zone = getActiveZone();
+  const zoneTotal = zone.species.length;
+  trackEvent('dive_end', { won, found: state.found, total: zoneTotal, zone: zone.id, mode: gameMode });
   $('#result-title').textContent = won ? '¡Misión cumplida!' : 'Terminó el tiempo';
   $('#result-message').textContent = won
-    ? 'Registraste las ' + TOTAL_SPECIES + ' especies antes de que terminara la inmersión.'
-    : 'Registraste ' + state.found + ' de ' + TOTAL_SPECIES + ' especies. Podés intentarlo de nuevo.';
+    ? `Registraste las ${zoneTotal} especies de ${zone.name} antes de que terminara la inmersión.`
+    : `Registraste ${state.found} de ${zoneTotal} especies en ${zone.name}. Podés intentarlo de nuevo o elegir otra zona en el mapa.`;
+  const rz = $('#result-zone-badge');
+  if (rz) setText(rz, zone.name + ' · ' + zone.region);
   $('#result-modal').classList.remove('hidden');
 }
 function resetDiveState(targetMode) {
@@ -4634,17 +6135,11 @@ function resetDiveState(targetMode) {
   recorded.clear();
   recordedKinds.clear();
   state.found = 0;
-  for (const a of fauna) {
-    a.found = false;
-    a.capturePulse = 0;
-    a.capturedDepth = null;
-    a.evadeTimer = 0;
-  }
-  document.querySelectorAll('.spec-slot').forEach(btn => {
-    btn.classList.remove('unlocked', 'active-inspect');
-  });
+  populateZoneFauna(currentZoneId);
+  renderZoneCatalog(currentZoneId);
 
-  state.depth = 22;
+  const zone = getActiveZone();
+  state.depth = zone.startDepth;
   state.heading = 0;
   state.time = 0;
   state.velForward = 0;
@@ -4663,11 +6158,11 @@ function resetDiveState(targetMode) {
   strobeLight.intensity = 0;
   renderer.toneMappingExposure = 1.05;
   snowMaterial.uniforms.uStrobe.value = 0;
-  camera.position.set(0, SURFACE_Y - 22 / 19.6, 10);
+  camera.position.set(0, SURFACE_Y - state.depth / getZoneDepthScale(), 10);
   camera.rotation.set(-0.14, 0, 0);
   hudEls.reticle.classList.remove('visible');
   updateScanButton(null);
-  setText(hudEls.status, 'Explorá la superficie verdosa y descendé hacia el abismo');
+  setText(hudEls.status, zone.statusHint);
   updateWaterOptics(state.depth, 0);
   telemetry();
 
@@ -4675,8 +6170,13 @@ function resetDiveState(targetMode) {
     state.playing = false;
     $('#initial-actions').hidden = false;
     $('#pause-actions').hidden = true;
+    const card = $('#modal .card');
+    if (card) card.classList.add('is-map-mode');
+    if (typeof renderZoneMapUI === 'function') renderZoneMapUI();
     $('#modal').classList.remove('hidden');
   } else {
+    const card = $('#modal .card');
+    if (card) card.classList.remove('is-map-mode');
     $('#modal').classList.add('hidden');
     state.playing = true;
     last = performance.now();
@@ -4713,20 +6213,31 @@ function telemetry(precomputedAlt) {
   setText(hudEls.depth, d + ' m');
   const deg = Math.round(((-state.heading * 180 / Math.PI) % 360 + 360) % 360);
   setText(hudEls.heading, String(deg).padStart(3, '0') + '°');
-  const progress = state.found + ' / ' + TOTAL_SPECIES;
+  const totalZoneSpecies = getActiveSpeciesTotal();
+  const progress = state.found + ' / ' + totalZoneSpecies;
   setText(hudEls.count, progress);
   setText($('#journal-progress-label'), progress + ' registradas');
   const progressBar = $('#journal-progress');
-  if (progressBar.value !== state.found) progressBar.value = state.found;
-  setText(hudEls.temp, (2.1 + Math.max(0, 1 - d / 3000) * 1.6).toFixed(1) + ' °C');
+  if (progressBar) {
+    if (progressBar.max !== totalZoneSpecies) progressBar.max = totalZoneSpecies;
+    if (progressBar.value !== state.found) progressBar.value = state.found;
+  }
+  setText(hudEls.temp, getZoneTemperature(d) + ' °C');
 
-  let zone = 'Lecho abisal';
-  if (airBlend > 0.5) zone = 'Superficie · Mar abierto';
-  else if (d < 480) zone = 'Aguas superficiales';
-  else if (d < 1550) zone = 'Zona pelágica superior';
-  else if (d < 2450) zone = 'Zona mesopelágica';
-  else if (d < 3250) zone = 'Zona batipelágica';
-  setText(hudEls.zoneLabel, zone);
+  const zone = getActiveZone();
+  let stratum = zone.id === 'valdes' ? 'Fondo de restingas y arena · Bosques de kelp' : 'Lecho abisal';
+  if (zone.id === 'valdes') {
+    if (airBlend > 0.5) stratum = 'Superficie · Golfo patagónico';
+    else if (d < 28) stratum = 'Aguas costeras someras';
+    else if (d < 85) stratum = 'Plataforma sublitoral · Cardúmenes';
+  } else {
+    if (airBlend > 0.5) stratum = 'Superficie · Mar abierto';
+    else if (d < 480) stratum = 'Aguas superficiales';
+    else if (d < 1550) stratum = 'Zona pelágica superior';
+    else if (d < 2450) stratum = 'Zona mesopelágica';
+    else if (d < 3250) stratum = 'Zona batipelágica';
+  }
+  setText(hudEls.zoneLabel, zone.name + ' · ' + stratum);
 }
 
 function toggleLight(silent = false) {
@@ -4791,6 +6302,11 @@ function scan() {
     active.capturedDepth = state.depth;
     recorded.add(active.name);
     recordedKinds.add(active.kind);
+    if (!globalDiscovered.has(active.kind)) {
+      globalDiscovered.add(active.kind);
+      persistGlobalDiscovered();
+      if (typeof renderZoneMapUI === 'function') renderZoneMapUI();
+    }
     state.found = recordedKinds.size;
     updateScanButton(active);
 
@@ -4807,7 +6323,7 @@ function scan() {
 
     if (active.kind === 'whale') audio.playWhaleSong();
     audio.playCaptureSequence();
-    trackEvent('species_capture', { species: active.kind, depth: Math.round(Math.max(0, state.depth)), found: state.found });
+    trackEvent('species_capture', { species: active.kind, zone: currentZoneId, depth: Math.round(Math.max(0, state.depth)), found: state.found });
 
     // Unlock collection dock slot
     const slot = document.querySelector(`.spec-slot[data-kind="${active.kind}"]`);
@@ -4817,7 +6333,7 @@ function scan() {
     statusUntil = 0;
     telemetry();
 
-    if (state.found === TOTAL_SPECIES && gameMode === 'mission') endDive(true);
+    if (state.found === getActiveSpeciesTotal() && gameMode === 'mission') endDive(true);
 
   } else {
     setText(hudEls.status, canObserve
@@ -4845,8 +6361,12 @@ function openSettings(tab = 'general') {
   closeJournal();
   state.playing = false;
   keys.clear();
+  const card = $('#modal .card');
+  if (card) card.classList.remove('is-map-mode');
   $('#initial-actions').hidden = true;
   $('#pause-actions').hidden = false;
+  const pauseZone = $('#pause-zone-label');
+  if (pauseZone) setText(pauseZone, getActiveZone().name);
   $('#resume').hidden = gameMode === null;
   $('#restart-dive').hidden = gameMode === null;
   switchSettingsTab(tab);
@@ -4864,7 +6384,7 @@ async function shareExperience(btn) {
   trackEvent('share', { method: navigator.share ? 'web_share' : 'clipboard' });
   try {
     if (navigator.share) {
-      await navigator.share({ title: 'Mar Argentino', text: 'Explorá las profundidades del Mar Argentino en 3D', url });
+      await navigator.share({ title: 'Mar Argentino 3D — Expedición al Fondo Marino', text: 'Piloteá un robot submarino 3D por el Cañón de Mar del Plata, Península Valdés y el Agujero Azul hasta los 3.600 m.', url });
       return;
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -4878,9 +6398,12 @@ $('#share-result').onclick = function() { shareExperience(this); };
 
 function beginDive(mode) {
   audio.init();
+  const card = $('#modal .card');
+  if (card) card.classList.remove('is-map-mode');
   if (gameMode === null) {
-    gameMode = mode;
-    trackEvent('dive_start', { mode });
+    trackEvent('dive_start', { mode, zone: currentZoneId });
+    resetDiveState(mode);
+    return;
   }
   $('#mission-clock').classList.toggle('hidden', gameMode !== 'mission');
   $('#modal').classList.add('hidden');
@@ -4890,6 +6413,78 @@ function beginDive(mode) {
 $('#start').onclick = () => beginDive('mission');
 $('#start-free').onclick = () => beginDive('free');
 $('#resume').onclick = () => beginDive(gameMode);
+
+renderZoneCatalog(currentZoneId);
+
+function renderZoneMapUI() {
+  const zone = getActiveZone();
+  setText($('#global-discovered-count'), globalDiscovered.size + ' / ' + TOTAL_GLOBAL_SPECIES);
+  setText($('#map-zone-region'), zone.region);
+  setText($('#map-zone-depth'), zone.depthRange);
+  setText($('#map-zone-name'), zone.name);
+  setText($('#map-zone-desc'), zone.desc);
+
+  document.querySelectorAll('.map-pin').forEach(pin => {
+    pin.classList.toggle('is-active', pin.dataset.zone === currentZoneId);
+  });
+  document.querySelectorAll('.zone-tab').forEach(tab => {
+    tab.classList.toggle('is-active', tab.dataset.zone === currentZoneId);
+  });
+  for (const id of ZONE_ORDER) {
+    const z = ZONES_DATA[id];
+    const doneCount = z.species.filter(k => globalDiscovered.has(k)).length;
+    const countEl = document.querySelector(`[data-pin-count="${id}"]`);
+    if (countEl) countEl.textContent = `${doneCount}/${z.species.length}`;
+  }
+
+  const list = $('#map-zone-species');
+  if (list) {
+    list.innerHTML = '';
+    for (const kind of zone.species) {
+      const meta = SPECIES_DATA[kind];
+      if (!meta) continue;
+      const discovered = globalDiscovered.has(kind);
+      const chip = document.createElement('div');
+      chip.className = 'zone-sp-chip' + (discovered ? ' is-discovered' : '');
+      chip.innerHTML = `<svg viewBox="${meta.iconViewBox}" aria-hidden="true">${meta.iconSvg}</svg><span class="sp-name">${meta.name}</span><span class="sp-badge">${discovered ? 'Registrada' : 'Por descubrir'}</span>`;
+      list.appendChild(chip);
+    }
+  }
+}
+
+function selectZone(zoneId) {
+  if (!ZONES_DATA[zoneId]) return;
+  currentZoneId = zoneId;
+  const zone = ZONES_DATA[zoneId];
+  renderZoneMapUI();
+  if (gameMode === null) {
+    applyZoneEnvironment(zoneId);
+    state.depth = zone.startDepth;
+    updateWaterOptics(state.depth, 0);
+    renderZoneCatalog(zoneId);
+    telemetry();
+  }
+}
+
+function cycleZone(dir) {
+  const idx = ZONE_ORDER.indexOf(currentZoneId);
+  const next = (idx + dir + ZONE_ORDER.length) % ZONE_ORDER.length;
+  selectZone(ZONE_ORDER[next]);
+}
+
+document.querySelectorAll('.map-pin').forEach(pin => {
+  pin.addEventListener('click', () => selectZone(pin.dataset.zone));
+  pin.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      selectZone(pin.dataset.zone);
+    }
+  });
+});
+document.querySelectorAll('.zone-tab').forEach(tab => {
+  tab.addEventListener('click', () => selectZone(tab.dataset.zone));
+});
+renderZoneMapUI();
 
 // Standard Gamepad API + live SVG visualizer + persistent custom remapping
 const padState = { yaw: 0, move: 0, depth: 0, buttons: [], index: null };
@@ -5096,7 +6691,12 @@ function pollGamepad() {
     else if (gameMode === null) $('#start').click();
     else $('#resume').click();
   } else if (!state.playing) {
-    if (gameMode === null && $('#pause-actions').hidden && edge(3)) $('#start-free').click();
+    if (gameMode === null && $('#pause-actions').hidden) {
+      if (edge(14)) cycleZone(-1);
+      else if (edge(15)) cycleZone(1);
+      else if (edge(3)) $('#start-free').click();
+      else if (edge(0)) $('#start').click();
+    }
     else if ($('#pause-actions').hidden && edge(0)) $('#start').click();
     else if (!$('#pause-actions').hidden && $('#settings-joystick').hidden && gameMode !== null && edge(0)) $('#resume').click();
   } else if (specOpen) {
@@ -5114,6 +6714,10 @@ addEventListener('gamepaddisconnected', e => {
 
 addEventListener('keydown', e => {
   if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) e.preventDefault();
+  if (!state.playing && gameMode === null && $('#pause-actions').hidden && !$('#modal').classList.contains('hidden')) {
+    if (!e.repeat && e.code === 'ArrowLeft') cycleZone(-1);
+    if (!e.repeat && e.code === 'ArrowRight') cycleZone(1);
+  }
   if (!e.repeat && e.code === 'KeyL') { audio.init(); toggleLight(); }
   if (!e.repeat && e.code === 'KeyE' && !journalOpen) scan();
   if (!e.repeat && e.code === 'KeyM') toggleAudio();
@@ -5306,12 +6910,16 @@ function update() {
   const moveInput = Math.max(-1, Math.min(1, (keys.has('KeyW') ? 1 : 0) - (keys.has('KeyS') ? 1 : 0) + padState.move + touchInput.move));
   const depthInput = Math.max(-1, Math.min(1, (keys.has('ArrowDown') ? 1 : 0) - (keys.has('ArrowUp') ? 1 : 0) + padState.depth + touchInput.depth));
 
+  const maxDepth = getZoneMaxDepth();
+  const depthRatio = maxDepth / 3600;
+  const depthScale = getZoneDepthScale();
+
   state.velYaw = lerp(state.velYaw, yawInput * 0.019, 0.14);
   state.velForward = lerp(state.velForward, moveInput * 0.115, 0.12);
-  state.velDepth = lerp(state.velDepth, depthInput * 2.35, 0.14);
+  state.velDepth = lerp(state.velDepth, depthInput * 2.35 * depthRatio, 0.14);
 
   state.heading += state.velYaw;
-  state.depth = Math.max(-30, Math.min(3600, state.depth + state.velDepth));
+  state.depth = Math.max(-30 * depthRatio, Math.min(maxDepth, state.depth + state.velDepth));
 
   const previousX = camera.position.x;
   const previousZ = camera.position.z;
@@ -5323,8 +6931,8 @@ function update() {
 
   const groundY = floor(camera.position.x, camera.position.z);
   const waveY = getWaveHeight(camera.position.x, camera.position.z, state.time);
-  const targetY = Math.max(groundY + 1.85, SURFACE_Y - state.depth / 19.6);
-  const surfFloat = Math.max(0, 1 - posDepth / 30);
+  const targetY = Math.max(groundY + 1.85, SURFACE_Y - state.depth / depthScale);
+  const surfFloat = Math.max(0, 1 - posDepth / (30 * depthRatio));
   const bob = lerp(
     Math.sin(state.time * 0.85) * 0.04,
     (waveY - SURFACE_Y) * 0.70 + Math.sin(state.time * 1.25) * 0.025,
@@ -5333,7 +6941,7 @@ function update() {
   camera.position.y = lerp(camera.position.y, targetY + bob, 0.18);
 
   airBlend = THREE.MathUtils.clamp((camera.position.y - waveY + 0.10) / 0.24, 0, 1);
-  if (camera.position.y < waveY + 0.05 && state.depth < 60) {
+  if (camera.position.y < waveY + 0.05 && posDepth < 60 * depthRatio) {
     state.lensWetness = lerp(state.lensWetness, 1.0, 0.35);
   } else {
     state.lensWetness = Math.max(0, state.lensWetness - dt * 0.9);
@@ -5366,7 +6974,7 @@ function update() {
   coneMat.uniforms.uTime.value = state.time;
   xrayMaterial.uniforms.uTime.value = state.time;
 
-  const targetPitchBlend = 1 - THREE.MathUtils.smoothstep(state.depth, -16, 36);
+  const targetPitchBlend = 1 - THREE.MathUtils.smoothstep(state.depth, -16 * depthRatio, 36 * depthRatio);
   state.surfPitchBlend = lerp(state.surfPitchBlend, targetPitchBlend, 0.032);
   camera.rotation.y = state.heading;
   const swellTilt = state.surfPitchBlend * Math.sin(state.time * 1.05 + camera.position.z * 0.08) * 0.012;
@@ -5394,13 +7002,33 @@ function update() {
   const alt = Math.max(0, camera.position.y - groundY);
   const horizontalMotion = Math.hypot(camera.position.x - previousX, camera.position.z - previousZ) / 0.115;
   const nearBottomMotion = horizontalMotion + Math.abs(state.velYaw) / 0.019 * 0.55
-    + Math.max(0, state.velDepth) / 2.35 * 0.45;
+    + Math.max(0, state.velDepth) / Math.max(0.05, 2.35 * depthRatio) * 0.45;
   stirSediment(alt, nearBottomMotion, camera.position.x, camera.position.z, state.heading, state.time);
 
-  // Update sea pen sway
-  for (const s of microFaunaSway) {
-    s.mesh.rotation.z = Math.sin(state.time * 1.2 + s.phase) * 0.08;
-    s.glow.material.uniforms.pulse.value = 0.28 + 0.26 * Math.pow(Math.max(0, Math.sin(state.time * 0.9 + s.phase)), 3);
+  // Update zone benthic animations (kelp forest, canyon sea pens, abyssal vent plumes)
+  if (valdesBenthicGroup.visible) {
+    for (const k of kelpSway) {
+      k.mesh.rotation.z = Math.sin(state.time * 0.95 + k.phase) * 0.065;
+      k.mesh.rotation.x = Math.cos(state.time * 0.72 + k.phase) * 0.045;
+    }
+  }
+  if (canonBenthicGroup.visible) {
+    for (const s of microFaunaSway) {
+      s.mesh.rotation.z = Math.sin(state.time * 1.2 + s.phase) * 0.08;
+      s.glow.material.uniforms.pulse.value = 0.28 + 0.26 * Math.pow(Math.max(0, Math.sin(state.time * 0.9 + s.phase)), 3);
+    }
+  }
+  if (agujeroBenthicGroup.visible) {
+    for (const vp of ventPlumes) {
+      const pos = vp.plume.geometry.attributes.position;
+      const arr = pos.array;
+      for (let i = 0; i < pos.count; i++) {
+        arr[i * 3 + 1] += dt * 1.15;
+        arr[i * 3] += Math.sin(state.time * 2.2 + i) * dt * 0.14;
+        if (arr[i * 3 + 1] > vp.baseH + 4.5) arr[i * 3 + 1] = vp.baseH;
+      }
+      pos.needsUpdate = true;
+    }
   }
 
   // Update organisms, recycle distant fauna ahead of camera, and find active target
@@ -5429,7 +7057,7 @@ function update() {
         a.group.rotateY(rnd() * Math.PI * 2);
       } else {
         // Strictly preserve pelagic water-column stratum (never drop onto seafloor)
-        const floorSafeY = floor(a.baseX, a.baseZ) + 12;
+        const floorSafeY = floor(a.baseX, a.baseZ) + (a.minFloorClear || 12);
         a.baseY = Math.max(a.minY, Math.max(floorSafeY, Math.min(a.maxY, a.baseY)));
         a.group.position.set(a.baseX, a.baseY, a.baseZ);
       }
@@ -5444,32 +7072,67 @@ function update() {
       const step = a.baseSpeed * dt;
       a.baseX += Math.sin(a.swimAngle) * step;
       a.baseZ += Math.cos(a.swimAngle) * step;
-      a.baseY = Math.max(a.minY, Math.max(floor(a.baseX, a.baseZ) + 12, Math.min(a.maxY, a.baseY)));
+      a.baseY = Math.max(a.minY, Math.max(floor(a.baseX, a.baseZ) + (a.minFloorClear || 12), Math.min(a.maxY, a.baseY)));
       a.group.position.set(
         a.baseX,
-        a.baseY + Math.sin(state.time * 0.45 + a.baseX) * 0.35,
+        a.baseY + Math.sin(state.time * 0.45 + a.phase) * 0.35,
         a.baseZ
       );
       a.group.rotation.y = a.swimAngle;
-    } else if (a.kind === 'jelly') {
-      a.group.position.y = a.baseY + Math.sin(state.time * 0.72 + a.baseY) * 0.38;
-      a.group.position.x = a.baseX + Math.sin(state.time * 0.2 + a.baseY) * 0.55;
-    } else if (a.kind === 'squid' || a.kind === 'fish') {
+    } else if (a.kind === 'dolphin') {
+      a.swimAngle += Math.sin(state.time * 0.52 + a.phase) * 0.0032;
+      const step = a.baseSpeed * dt;
+      a.baseX += Math.sin(a.swimAngle) * step;
+      a.baseZ += Math.cos(a.swimAngle) * step;
+      a.baseY = Math.max(a.minY, Math.max(floor(a.baseX, a.baseZ) + (a.minFloorClear || 12), Math.min(a.maxY, a.baseY)));
+      const verticalPhase = state.time * 1.15 + a.phase;
+      a.group.position.set(
+        a.baseX,
+        a.baseY + Math.sin(verticalPhase) * 0.52,
+        a.baseZ
+      );
+      a.group.rotation.y = a.swimAngle;
+      a.group.rotation.x = -Math.cos(verticalPhase) * 0.085;
+    } else if (a.kind === 'jelly' || a.kind === 'dumbo') {
+      const bobAmp = a.kind === 'dumbo' ? 0.46 : 0.38;
+      const driftAmp = a.kind === 'dumbo' ? 0.85 : 0.55;
+      if (a.kind === 'dumbo') {
+        a.swimAngle += Math.sin(state.time * 0.3 + a.phase) * 0.004;
+        a.baseX += Math.sin(a.swimAngle) * a.baseSpeed * dt;
+        a.baseZ += Math.cos(a.swimAngle) * a.baseSpeed * dt;
+        a.group.rotation.y = a.swimAngle;
+      }
+      a.group.position.y = a.baseY + Math.sin(state.time * 0.72 + a.phase) * bobAmp;
+      a.group.position.x = a.baseX + Math.sin(state.time * 0.2 + a.phase) * driftAmp;
+    } else if (a.kind === 'ray') {
+      a.swimAngle += Math.sin(state.time * 0.32 + a.phase) * 0.0055;
+      const step = a.baseSpeed * dt;
+      a.baseX += Math.sin(a.swimAngle) * step;
+      a.baseZ += Math.cos(a.swimAngle) * step;
+      a.baseY = Math.max(a.minY, Math.max(floor(a.baseX, a.baseZ) + (a.minFloorClear || 6), Math.min(a.maxY, a.baseY)));
+      a.group.position.set(
+        a.baseX,
+        a.baseY + Math.sin(state.time * 0.65 + a.phase) * 0.24,
+        a.baseZ
+      );
+      a.group.rotation.y = a.swimAngle;
+    } else if (a.kind === 'squid' || a.kind === 'fish' || a.kind === 'pejerrey' || a.kind === 'salmon' || a.kind === 'mero') {
       const distSq = dx * dx + dz * dz + Math.pow(a.baseY - camera.position.y, 2);
-      if (state.light && distSq < 72 && Math.abs(state.velForward) > 0.075 && a.evadeTimer <= 0.1) {
+      const canEvade = a.kind !== 'mero';
+      if (canEvade && state.light && distSq < 72 && Math.abs(state.velForward) > 0.075 && a.evadeTimer <= 0.1) {
         a.evadeTimer = 1.4;
         a.swimAngle = Math.atan2(dx, dz) + (rnd() - 0.5) * 0.5;
       } else {
-        a.swimAngle += Math.sin(state.time * 0.4 + a.minY) * 0.008;
+        a.swimAngle += Math.sin(state.time * (a.kind === 'mero' ? 0.28 : 0.4) + a.phase) * (a.kind === 'mero' ? 0.005 : 0.008);
       }
       speedMult = a.evadeTimer > 0 ? 2.3 : 1.0;
       const step = a.baseSpeed * speedMult * dt;
       a.baseX += Math.sin(a.swimAngle) * step;
       a.baseZ += Math.cos(a.swimAngle) * step;
-      a.baseY = Math.max(a.minY, Math.max(floor(a.baseX, a.baseZ) + 12, Math.min(a.maxY, a.baseY)));
+      a.baseY = Math.max(a.minY, Math.max(floor(a.baseX, a.baseZ) + (a.minFloorClear || 12), Math.min(a.maxY, a.baseY)));
       a.group.position.set(
         a.baseX,
-        a.baseY + Math.sin(state.time * 0.8 + a.baseX) * 0.25,
+        a.baseY + Math.sin(state.time * 0.8 + a.phase) * 0.25,
         a.baseZ
       );
       a.group.rotation.y = a.swimAngle;
@@ -5614,9 +7277,10 @@ function update() {
   if (atBoundary) {
     setText(hudEls.status, 'Límite del área de exploración · cambiá de rumbo');
   } else if (state.time > statusUntil) {
-    const hint = active && canObserve ? '' : state.found === TOTAL_SPECIES
-      ? 'Catálogo completo · 7 / 7 especies registradas'
-      : 'Explorá la superficie verdosa y descendé hacia el abismo';
+    const totalZone = getActiveSpeciesTotal();
+    const hint = active && canObserve ? '' : state.found === totalZone
+      ? `Catálogo completo · ${totalZone} / ${totalZone} especies registradas`
+      : getActiveZone().statusHint;
     setText(hudEls.status, hint);
   }
   telemetry(alt);
